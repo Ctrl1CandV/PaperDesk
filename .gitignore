@@ -36,3 +36,7 @@ paperdesk-backup-*.json
 /tests/.tmp/
 .DS_Store
 Thumbs.db
+research-workspace/source-code/**/dataset/images/
+research-workspace/source-code/**/results/*.png
+research-workspace/source-code/**/.vscode/
+research-workspace/source-code/**/dataset/*.png

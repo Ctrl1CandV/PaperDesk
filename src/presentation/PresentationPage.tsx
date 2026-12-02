@@ -8,11 +8,14 @@
  *      收起别的，讲到哪一点就点亮它并展开关键词；右侧是这一点的结论、原图或表和出处。
  *    - 因为组会是共享屏幕，老师看得到整页，所以页面只放展示材料，不放讲稿提示；打印讲义是导图在前、各分支随后。
  */
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { AppLink } from '../app/navigation';
+import { aiClient, getAiStatus } from '../assistant/api';
 import { contentRepository } from '../content/repository';
 import type { Guide, GuideSummary, Presentation, TalkPoint, TalkSource, TalkStop } from '../content/types';
 import { Markdown } from '../reader/Markdown';
+import { PaperFigure } from '../reader/PaperFigure';
+import { VisualPaperContent, type VisualCompareSelection } from '../reader/VisualCompareDialog';
 import { Dialog } from '../ui/Dialog';
 import { TalkOverview, TalkStage, type MapTarget, type Reveal } from './TalkMap';
 import './presentation.css';
@@ -84,6 +87,17 @@ function Talk({ talk, guide }: { talk: Presentation; guide: GuideSummary }) {
   const indexOf = useCallback((id: string) => steps.findIndex(step => stepId(step, talk) === id), [steps, talk]);
   const [active, setActive] = useState(() => Math.max(0, indexOf(window.location.hash.slice(1))));
   const [guideUnit, setGuideUnit] = useState<string>();
+  const [sourceCodeMessage, setSourceCodeMessage] = useState('');
+  async function openSourceCode() {
+    setSourceCodeMessage('');
+    try {
+      const status = await getAiStatus();
+      await aiClient(status.csrfToken).openSourceCode(talk.guideId);
+      setSourceCodeMessage('源码目录已在 VS Code 中打开。');
+    } catch (error) {
+      setSourceCodeMessage(error instanceof Error ? error.message : '未能打开源码目录。');
+    }
+  }
   const sections = useRef(new Map<number, HTMLElement>());
   const scrolling = useRef(0);
   const remember = useCallback((index: number) => history.replaceState(history.state, '', `${location.pathname}${location.search}${index ? `#${stepId(steps[index], talk)}` : ''}`), [steps, talk]);
@@ -130,9 +144,11 @@ function Talk({ talk, guide }: { talk: Presentation; guide: GuideSummary }) {
         <p className="talk-meta"><span>{talk.minutes} 分钟</span><span>{talk.parts.length} 个分支 · {totalStops} 个讲解点</span><span>依据导读修订 {talk.revision}</span></p>
       </div>
       <div className="talk-actions">
+        <button type="button" id="talk-source-code-action" className="talk-print" onClick={() => void openSourceCode()} title="在 VS Code 中打开该论文源码目录"><span>源码实现</span></button>
         <button type="button" className="talk-print" onClick={() => window.print()} title="导图在前，各分支随后；可在打印对话框里另存为 PDF"><PrintIcon /><span>打印讲义</span></button>
       </div>
     </header>
+    {sourceCodeMessage && <p className="talk-source-code-status" role="status">{sourceCodeMessage}</p>}
 
     <section className="talk-overview" aria-labelledby="talk-thesis">
       <p className="talk-thesis" id="talk-thesis"><span>一句话</span>{talk.thesis}</p>
@@ -186,13 +202,16 @@ function Talk({ talk, guide }: { talk: Presentation; guide: GuideSummary }) {
       </div>
     </div>
     <footer className="talk-footer"><p>{talk.review}</p><p>图表与数字沿用导读中的出处和条件；汇报页不代表已读原文。</p></footer>
-    {guideUnit && <GuideSection guideId={talk.guideId} revision={talk.revision} unitId={guideUnit} onClose={() => setGuideUnit(undefined)} />}
+    {guideUnit && <GuideSection guideId={talk.guideId} revision={talk.revision} unitId={guideUnit} talk={talk} onClose={() => setGuideUnit(undefined)} />}
   </main>;
 }
 
 /** The reviewed guide section behind a stop, for questions during or after the talk. */
-function GuideSection({ guideId, revision, unitId, onClose }: { guideId: string; revision: number; unitId: string; onClose: () => void }) {
+function GuideSection({ guideId, revision, unitId, talk, onClose }: { guideId: string; revision: number; unitId: string; talk: Presentation; onClose: () => void }) {
   const [guide, setGuide] = useState<Guide>(), [error, setError] = useState('');
+  const [visual, setVisual] = useState<VisualCompareSelection | null>(null);
+  const prosePaneRef = useRef<HTMLDivElement>(null);
+  const savedScrollRef = useRef(0);
   useEffect(() => {
     const controller = new AbortController();
     contentRepository.get(guideId, revision, { signal: controller.signal }).then(value => { if (!controller.signal.aborted) value ? setGuide(value) : setError('导读暂不可用。'); })
@@ -200,8 +219,85 @@ function GuideSection({ guideId, revision, unitId, onClose }: { guideId: string;
     return () => controller.abort();
   }, [guideId, revision]);
   const unit = guide?.units.find(item => item.id === unitId);
-  return <Dialog title={unit?.heading ?? '导读原文'} className="talk-guide-dialog" onClose={onClose}>
+  // If this unit mentions "图 k" and the guide owns figure-k as a local asset (even if originally placed in another section), load it right into this guide view.
+  const extraFigures = useMemo(() => {
+    if (!guide || !unit) return [];
+    const referencedNums = new Set<number>();
+    for (const m of unit.markdown.matchAll(/(?:图|Figure|Fig\.?)\s*0*(\d+)/gi)) referencedNums.add(Number(m[1]));
+    const items: Array<{ figure: NonNullable<ReturnType<typeof contentRepository.figure>>; caption: string }> = [];
+    for (const asset of guide.metadata.assets) {
+      const num = Number(asset.path.match(/(?:figure|fig)[-_ ]*0*(\d+)/i)?.[1]);
+      if (!num || !referencedNums.has(num) || unit.markdown.includes(asset.path)) continue;
+      const fig = contentRepository.figure(guide.metadata.id, guide.metadata.revision, asset.path);
+      if (fig) items.push({ figure: { ...fig, alt: asset.alt || fig.alt, rights: asset.rights || fig.rights }, caption: `原论文图 ${num}` });
+    }
+    return items;
+  }, [guide, unit]);
+  const pendingRestoreRef = useRef< HTMLButtonElement | null >(null);
+  const openVisual = useCallback((selection: VisualCompareSelection) => {
+    const dialogEl = prosePaneRef.current?.closest('dialog');
+    if (!visual) {
+      savedScrollRef.current = (dialogEl?.scrollTop || prosePaneRef.current?.scrollTop || 0);
+    }
+    let enriched = selection;
+    if (!selection.figure && !selection.table && selection.kind === 'table') {
+      for (const part of talk.parts) for (const stop of part.stops) {
+        if (stop.table && (stop.unitId === unitId || stop.sources?.some(s => s.label.includes(`表 ${selection.number}`)))) {
+          enriched = { ...selection, table: { headers: stop.table.columns, rows: stop.table.rows } };
+          break;
+        }
+      }
+    }
+    setVisual(enriched);
+  }, [talk, unitId, visual]);
+  const closeVisual = useCallback(() => {
+    pendingRestoreRef.current = visual?.trigger ?? null;
+    setVisual(null);
+  }, [visual]);
+  useLayoutEffect(() => {
+    const dialogEl = prosePaneRef.current?.closest('dialog');
+    if (visual) {
+      if (dialogEl) dialogEl.scrollTop = 0;
+      if (prosePaneRef.current) {
+        const paneBox = prosePaneRef.current.getBoundingClientRect();
+        const triggerBox = visual.trigger.getBoundingClientRect();
+        prosePaneRef.current.scrollTop += (triggerBox.top - paneBox.top) - 80;
+      }
+    } else if (pendingRestoreRef.current) {
+      const trigger = pendingRestoreRef.current;
+      const y = savedScrollRef.current;
+      pendingRestoreRef.current = null;
+      if (dialogEl) dialogEl.scrollTop = y;
+      if (prosePaneRef.current) prosePaneRef.current.scrollTop = y;
+      trigger.focus({ preventScroll: true });
+      requestAnimationFrame(() => {
+        if (dialogEl) dialogEl.scrollTop = y;
+        trigger.focus({ preventScroll: true });
+      });
+    }
+  }, [visual]);
+  return <Dialog title={unit?.heading ?? '导读原文'} className={visual ? 'talk-guide-dialog is-comparing' : 'talk-guide-dialog'} onClose={onClose}>
     <p className="talk-guide-meta">导读修订 {revision} · 这一节的完整讲解 <AppLink to={`/read/${guideId}/${revision}#${unitId}`}>在阅读页打开 →</AppLink></p>
-    {error ? <p role="alert">{error}</p> : !guide ? <p role="status">正在读取导读…</p> : unit ? <div className="prose talk-guide-prose"><Markdown guide={guide} unitId={unit.id} markdown={unit.markdown} onCitation={citation => window.open(citation.url, '_blank', 'noopener,noreferrer')} /></div> : <p>这一节在当前修订中不可用。</p>}
+    {error ? <p role="alert">{error}</p> : !guide ? <p role="status">正在读取导读…</p> : unit ? (
+      <div className={visual ? 'talk-guide-compare' : 'talk-guide-single'}>
+        {visual && (
+          <section className="visual-compare-paper talk-guide-visual" aria-label="论文图表">
+            <div className="talk-guide-visual-head">
+              <h3>{visual.label}</h3>
+              <button type="button" className="close-source" onClick={closeVisual}>关闭对照 <span aria-hidden="true">×</span></button>
+            </div>
+            <VisualPaperContent selection={visual} />
+          </section>
+        )}
+        <div ref={prosePaneRef} className="prose talk-guide-prose" role="region" aria-label="原文导读内容">
+          <Markdown guide={guide} unitId={unit.id} markdown={unit.markdown} onCitation={citation => window.open(citation.url, '_blank', 'noopener,noreferrer')} onVisual={openVisual} />
+          {extraFigures.length > 0 && (
+            <div className="talk-guide-supplemental-figures" aria-label="本节关联论文原图">
+              {extraFigures.map(item => <PaperFigure key={item.figure.url} figure={item.figure} caption={item.caption} compact />)}
+            </div>
+          )}
+        </div>
+      </div>
+    ) : <p>这一节在当前修订中不可用。</p>}
   </Dialog>;
 }

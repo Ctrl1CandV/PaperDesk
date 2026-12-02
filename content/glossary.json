@@ -5601,6 +5601,136 @@
    "zh": "ALMITA",
    "field": "Agent 评测 · 对话基准",
    "explain": "面向客服对话 Agent 的测试集，由自动化流水线生成意图、处理流程、工具接口和对话路径，再抽取对话前缀作为测试。人工筛选后的版本包含 14 种意图、192 段对话，共 1,420 个测试。"
+  },
+  {
+   "id": "siglip",
+   "term": "SigLIP",
+   "aliases": [
+    "SigLIP"
+   ],
+   "full": "Sigmoid Loss for Language-Image Pre-training",
+   "zh": "基于逐对 Sigmoid 损失的图文预训练",
+   "field": "多模态学习 · 预训练方法",
+   "explain": "把图文对比预训练从全批次 softmax 归一化改为对每一对图文独立做二分类 sigmoid 逻辑损失的方法，配合可学习负偏置与环状分块计算，兼顾小批量精度与多卡显存效率。",
+   "builds": "由 Google DeepMind 的 Zhai 等人在 ICCV 2023 提出，改进自 CLIP 与 LiT 的双塔对比框架。",
+   "guide": "/read/siglip/1#pairwise-sigmoid",
+   "source": {
+    "label": "arXiv 原文",
+    "url": "https://arxiv.org/abs/2303.15343"
+   }
+  },
+  {
+   "id": "siglit",
+   "term": "SigLiT",
+   "aliases": [
+    "SigLiT"
+   ],
+   "full": "Sigmoid Locked-image Tuning",
+   "zh": "基于 Sigmoid 损失的锁定图像微调",
+   "field": "多模态学习 · 高效预训练",
+   "explain": "冻结预先训练好的强视觉编码器（甚至预先算好图像嵌入），只用逐对 sigmoid 损失从头训练文本编码器来对齐视觉空间的轻量方案。",
+   "builds": "将 LiT（Locked-image Tuning）中的对称 softmax 目标替换为 SigLIP 损失，4 张 TPU-v4 两天即可在 ImageNet 零样本分类上达到 84.5%。",
+   "guide": "/read/siglip/1#small-compute",
+   "source": {
+    "label": "arXiv 原文",
+    "url": "https://arxiv.org/abs/2303.15343"
+   }
+  },
+  {
+   "id": "clip",
+   "term": "CLIP",
+   "aliases": [
+    "CLIP"
+   ],
+   "full": "Contrastive Language-Image Pre-training",
+   "zh": "对比式语言—图像预训练",
+   "field": "多模态学习 · 视觉语言底座",
+   "explain": "利用大规模网页图文配对同时训练图像编码器与文本编码器，在共享向量空间中用批次级对称 softmax 对比损失拉近配对图文、推远非配对图文，从而支持零样本分类与跨模态检索。",
+   "builds": "由 OpenAI（Radford 等，ICML 2021）提出，确立了双塔图文对比预训练的主流范式。",
+   "source": {
+    "label": "arXiv 原文",
+    "url": "https://arxiv.org/abs/2103.00020"
+   }
+  },
+  {
+   "id": "vit",
+   "term": "ViT",
+   "aliases": [
+    "ViT",
+    "视觉 Transformer"
+   ],
+   "full": "Vision Transformer",
+   "zh": "视觉 Transformer",
+   "field": "计算机视觉 · 骨干架构",
+   "explain": "把输入图片切成固定大小的方格图像块（如 16×16 像素），将每个图像块线性投影成词元向量并加上位置编码，直接送入标准 Transformer 编码器提取视觉表征。",
+   "builds": "由 Dosovitskiy 等人在 ICLR 2021 提出，是 CLIP 与 SigLIP 默认采用的图像编码器架构。",
+   "source": {
+    "label": "arXiv 原文",
+    "url": "https://arxiv.org/abs/2010.11929"
+   }
+  },
+  {
+   "id": "infonce",
+   "term": "InfoNCE",
+   "aliases": [
+    "InfoNCE"
+   ],
+   "full": "Noise-Contrastive Estimation of Mutual Information",
+   "zh": "信息噪声对比估计损失",
+   "field": "表征学习 · 对比损失",
+   "explain": "对比学习中最常用的多分类交叉熵形式损失：给定一个锚点样本，要求它在包含 1 个正样本与多个同批次负样本的候选集合中经 softmax 归一化后取得最高概率。",
+   "builds": "由 van den Oord 等人在 CPC（2018）中推广，后被 SimCLR、CLIP 等广泛采用。",
+   "source": {
+    "label": "arXiv 原文",
+    "url": "https://arxiv.org/abs/1807.03748"
+   }
+  },
+  {
+   "id": "locked-image-tuning",
+   "term": "LiT",
+   "aliases": [
+    "LiT"
+   ],
+   "full": "Locked-image Tuning",
+   "zh": "锁定图像文本微调",
+   "field": "多模态学习 · 迁移策略",
+   "explain": "在图文对比训练中锁死（冻结）预训练好的图像编码器权重不更新，只训练文本编码器去读懂已有的高质量视觉表征，从而大幅节省算力并避免网页噪声破坏视觉特征。",
+   "builds": "由 Zhai 等人在 CVPR 2022 提出，是 SigLiT 的直接基础。",
+   "source": {
+    "label": "arXiv 原文",
+    "url": "https://arxiv.org/abs/2111.07991"
+   }
+  },
+  {
+   "id": "all-gather",
+   "term": "all-gather",
+   "aliases": [
+    "all-gather",
+    "全局聚合"
+   ],
+   "full": "All-Gather Collective Communication",
+   "zh": "跨设备全局聚合通信",
+   "field": "分布式系统 · 集合通信",
+   "explain": "多卡并行训练中的一种集合通信操作：每张加速卡把自己的本地张量广播出去，同时收集其余所有卡的张量，结束后每张卡都持有一份拼接完整的全局批次张量。",
+   "builds": "常规分布式 CLIP 用它收集全部图文向量以计算全局 softmax 分母；SigLIP 用邻居环状置换取代了它。",
+   "guide": "/read/siglip/1#chunked-distributed"
+  },
+  {
+   "id": "sovit-400m",
+   "term": "SoViT-400m",
+   "aliases": [
+    "SoViT-400m"
+   ],
+   "full": "Shape-Optimized Vision Transformer (400M)",
+   "zh": "形状优化的 4 亿参数视觉 Transformer",
+   "field": "计算机视觉 · 缩放律架构",
+   "explain": "通过计算最优缩放律联合搜索宽度、深度和前馈层维度得到的约 4 亿参数 ViT 结构，在相近推理开销下可达到传统十亿级 ViT 的表征精度。",
+   "builds": "由 Alabdulmohsin 等人在 NeurIPS 2023 提出，与 SigLIP 结合后成为开源多模态大模型常用的视觉编码器。",
+   "guide": "/read/siglip/1#scaling-and-multilingual",
+   "source": {
+    "label": "arXiv 原文",
+    "url": "https://arxiv.org/abs/2305.13035"
+   }
   }
  ]
 }

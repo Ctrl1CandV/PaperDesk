@@ -14,7 +14,7 @@ const specFile = process.argv[2];
 if (!specFile) { console.error('Usage: node scripts/content/new-revision.mjs <spec.json>'); process.exit(1); }
 const spec = JSON.parse(readFileSync(specFile, 'utf8'));
 const guides = resolve('content/guides');
-const base = JSON.parse(readFileSync(resolve(guides, spec.base), 'utf8'));
+const base = spec.base ? JSON.parse(readFileSync(resolve(guides, spec.base), 'utf8')) : spec.baseData;
 const body = readFileSync(resolve(guides, spec.bodyFile));
 const tree = unified().use(remarkParse).use(remarkGfm).use(remarkMath).parse(body.toString('utf8'));
 const text = node => typeof node.value === 'string' ? node.value : (node.children ?? []).map(text).join('');

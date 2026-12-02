@@ -12,6 +12,7 @@ test('venue references prefer CCF A/B and use a dated CAS major category where a
     ['agentbench', 'CCF-A', '2026目录'],
     ['agentprune', 'CCF-A', '2026目录'],
     ['tau-bench', 'CCF-A', '2026目录'],
+    ['siglip', 'CCF-A', '2026目录'],
     ['multi-agent-communication-survey', 'CCF-B', '2026目录'],
   ];
   for (const [id, label, edition] of cases) {

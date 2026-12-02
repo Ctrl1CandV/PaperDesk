@@ -1,0 +1,960 @@
+{"image": "images/train/c25_04.png", "caption": "near the upper right sits a deep blue triangular form", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c85_02.png", "caption": "there is a teal square in the top-right corner", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c52_05.png", "caption": "at top-left sits a golden square block", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c48_05.png", "caption": "a gold circle at top-left", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c72_09.png", "caption": "an image of a violet triangle at top-left", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c67_07.png", "caption": "there is a vivid purple round disk in the bottom-right corner", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c30_01.png", "caption": "in the bottom-left corner sits a blue rhombus", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c91_04.png", "caption": "a cyan triangular form at bottom-right", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c39_07.png", "caption": "an image of a green square block at bottom-right", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c61_09.png", "caption": "at top-right sits a golden rhombus", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c70_03.png", "caption": "at bottom-left sits a vivid purple square block", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c45_09.png", "caption": "a vivid green rhombus in the top-right corner", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c90_05.png", "caption": "at bottom-left sits a aqua triangle", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c66_04.png", "caption": "an image of a vivid purple circular shape near the lower left", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c91_01.png", "caption": "there is a cyan triangular form at bottom-right", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c75_06.png", "caption": "near the lower right sits a purple triangle", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c33_00.png", "caption": "an image of a vivid green circle near the upper right", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c48_02.png", "caption": "an image of a yellow circle at top-left", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c21_08.png", "caption": "there is a cobalt square in the top-right corner", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c84_07.png", "caption": "a cyan square block near the upper left", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c90_03.png", "caption": "a cyan triangular form in the bottom-left corner", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c25_01.png", "caption": "there is a deep blue three-sided shape near the upper right", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c30_05.png", "caption": "a blue diamond at bottom-left", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c54_02.png", "caption": "at bottom-left sits a gold box", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c64_05.png", "caption": "a violet circle near the upper left", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c85_00.png", "caption": "in the top-right corner sits a cyan box", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c84_00.png", "caption": "near the upper left sits a teal box", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c26_04.png", "caption": "a deep blue three-sided shape near the lower left", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c23_09.png", "caption": "a cobalt square near the lower right", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c21_02.png", "caption": "there is a cobalt square at top-right", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c15_04.png", "caption": "there is a bright red tilted diamond near the lower right", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c58_08.png", "caption": "at bottom-left sits a gold triangle", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c53_03.png", "caption": "a gold square block near the upper right", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c76_00.png", "caption": "a purple tilted diamond near the upper left", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c28_08.png", "caption": "near the upper left sits a blue tilted diamond", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c50_09.png", "caption": "in the bottom-left corner sits a golden circular shape", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c26_08.png", "caption": "an image of a cobalt three-sided shape in the bottom-left corner", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c37_06.png", "caption": "an image of a emerald box in the top-right corner", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c50_01.png", "caption": "in the bottom-left corner sits a gold circle", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c64_02.png", "caption": "there is a purple round disk near the upper left", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c07_05.png", "caption": "at bottom-right sits a crimson box", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c08_08.png", "caption": "there is a red three-sided shape near the upper left", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c25_06.png", "caption": "there is a blue triangular form in the top-right corner", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c29_06.png", "caption": "there is a cobalt rhombus at top-right", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c30_00.png", "caption": "there is a cobalt diamond at bottom-left", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c62_01.png", "caption": "in the bottom-left corner sits a gold tilted diamond", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c43_02.png", "caption": "there is a vivid green triangle near the lower right", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c82_04.png", "caption": "near the lower left sits a teal round disk", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c59_09.png", "caption": "a gold triangular form near the lower right", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c31_01.png", "caption": "an image of a cobalt rhombus near the lower right", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c58_01.png", "caption": "near the lower left sits a yellow triangle", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c21_05.png", "caption": "a cobalt square block near the upper right", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c92_01.png", "caption": "at top-left sits a teal rhombus", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c16_01.png", "caption": "there is a cobalt circular shape in the top-left corner", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c89_00.png", "caption": "there is a aqua three-sided shape near the upper right", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c34_04.png", "caption": "a green round disk in the bottom-left corner", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c45_07.png", "caption": "a emerald rhombus at top-right", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c72_08.png", "caption": "an image of a purple three-sided shape near the upper left", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c65_03.png", "caption": "an image of a violet circle near the upper right", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c26_00.png", "caption": "there is a cobalt triangle in the bottom-left corner", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c02_09.png", "caption": "there is a crimson circle at bottom-left", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c09_07.png", "caption": "near the upper right sits a bright red triangular form", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c83_06.png", "caption": "at bottom-right sits a aqua circular shape", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c94_04.png", "caption": "there is a teal tilted diamond at bottom-left", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c21_04.png", "caption": "there is a deep blue square block near the upper right", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c17_09.png", "caption": "an image of a blue round disk in the top-right corner", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c82_02.png", "caption": "a cyan circle near the lower left", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c32_02.png", "caption": "an image of a vivid green round disk at top-left", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c31_09.png", "caption": "an image of a blue tilted diamond at bottom-right", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c28_03.png", "caption": "there is a cobalt tilted diamond near the upper left", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c53_06.png", "caption": "there is a yellow square block in the top-right corner", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c22_04.png", "caption": "a deep blue square in the bottom-left corner", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c07_08.png", "caption": "an image of a red square block near the lower right", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c23_08.png", "caption": "a blue box near the lower right", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c94_00.png", "caption": "a teal rhombus in the bottom-left corner", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c18_00.png", "caption": "a blue round disk in the bottom-left corner", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c39_06.png", "caption": "there is a green square block near the lower right", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c86_02.png", "caption": "at bottom-left sits a teal square", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c15_03.png", "caption": "there is a crimson tilted diamond near the lower right", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c40_08.png", "caption": "an image of a green triangular form at top-left", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c32_04.png", "caption": "at top-left sits a vivid green circular shape", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c92_00.png", "caption": "a aqua rhombus in the top-left corner", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c05_03.png", "caption": "a bright red square at top-right", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c26_09.png", "caption": "an image of a deep blue triangular form in the bottom-left corner", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c75_00.png", "caption": "a vivid purple three-sided shape at bottom-right", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c23_02.png", "caption": "there is a blue box in the bottom-right corner", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c37_00.png", "caption": "there is a emerald square block near the upper right", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c05_04.png", "caption": "a crimson square at top-right", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c86_01.png", "caption": "at bottom-left sits a aqua box", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c50_06.png", "caption": "an image of a golden circular shape in the bottom-left corner", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c93_08.png", "caption": "at top-right sits a aqua rhombus", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c86_08.png", "caption": "at bottom-left sits a teal square block", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c49_09.png", "caption": "an image of a golden round disk in the top-right corner", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c43_05.png", "caption": "there is a emerald triangle near the lower right", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c27_05.png", "caption": "there is a cobalt triangular form in the bottom-right corner", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c13_07.png", "caption": "there is a bright red tilted diamond near the upper right", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c07_00.png", "caption": "a bright red box at bottom-right", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c57_02.png", "caption": "in the top-right corner sits a gold three-sided shape", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c75_04.png", "caption": "there is a purple triangle at bottom-right", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c65_06.png", "caption": "at top-right sits a purple circular shape", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c90_00.png", "caption": "at bottom-left sits a teal three-sided shape", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c11_02.png", "caption": "a bright red triangular form in the bottom-right corner", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c52_06.png", "caption": "an image of a golden box in the top-left corner", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c59_01.png", "caption": "an image of a yellow triangle at bottom-right", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c71_07.png", "caption": "a vivid purple box in the bottom-right corner", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c61_08.png", "caption": "at top-right sits a golden diamond", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c74_06.png", "caption": "an image of a vivid purple triangular form at bottom-left", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c81_07.png", "caption": "there is a cyan circular shape near the upper right", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c63_01.png", "caption": "there is a golden tilted diamond at bottom-right", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c69_01.png", "caption": "in the top-right corner sits a violet square block", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c52_00.png", "caption": "at top-left sits a gold square block", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c95_06.png", "caption": "a cyan rhombus in the bottom-right corner", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c29_01.png", "caption": "near the upper right sits a deep blue tilted diamond", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c88_03.png", "caption": "a cyan three-sided shape at top-left", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c93_03.png", "caption": "a teal rhombus in the top-right corner", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c47_04.png", "caption": "in the bottom-right corner sits a green diamond", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c34_02.png", "caption": "in the bottom-left corner sits a emerald circle", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c69_08.png", "caption": "in the top-right corner sits a purple square block", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c64_03.png", "caption": "at top-left sits a vivid purple round disk", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c50_05.png", "caption": "a yellow circle near the lower left", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c30_02.png", "caption": "an image of a cobalt diamond in the bottom-left corner", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c86_03.png", "caption": "there is a cyan box near the lower left", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c70_01.png", "caption": "an image of a violet square block in the bottom-left corner", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c57_03.png", "caption": "an image of a gold triangular form in the top-right corner", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c63_02.png", "caption": "an image of a golden rhombus near the lower right", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c19_04.png", "caption": "an image of a deep blue round disk at bottom-right", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c18_04.png", "caption": "an image of a blue circle near the lower left", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c80_09.png", "caption": "there is a aqua circle near the upper left", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c27_01.png", "caption": "in the bottom-right corner sits a deep blue three-sided shape", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c18_06.png", "caption": "an image of a cobalt round disk near the lower left", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c71_02.png", "caption": "a violet square at bottom-right", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c73_07.png", "caption": "there is a purple triangular form in the top-right corner", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c05_02.png", "caption": "near the upper right sits a red box", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c13_03.png", "caption": "a bright red diamond near the upper right", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c12_02.png", "caption": "a red tilted diamond near the upper left", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c51_06.png", "caption": "there is a golden round disk in the bottom-right corner", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c86_07.png", "caption": "there is a teal box in the bottom-left corner", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c13_06.png", "caption": "near the upper right sits a crimson tilted diamond", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c79_09.png", "caption": "an image of a purple diamond at bottom-right", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c83_00.png", "caption": "at bottom-right sits a teal circle", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c73_06.png", "caption": "there is a purple three-sided shape near the upper right", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c67_01.png", "caption": "in the bottom-right corner sits a vivid purple round disk", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c37_08.png", "caption": "a vivid green square at top-right", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c17_04.png", "caption": "an image of a blue round disk in the top-right corner", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c86_00.png", "caption": "at bottom-left sits a teal square", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c51_05.png", "caption": "an image of a gold circular shape in the bottom-right corner", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c44_09.png", "caption": "an image of a green rhombus near the upper left", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c28_04.png", "caption": "an image of a deep blue diamond in the top-left corner", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c88_02.png", "caption": "a aqua triangular form in the top-left corner", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c53_00.png", "caption": "a yellow box near the upper right", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c54_01.png", "caption": "at bottom-left sits a yellow square block", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c60_02.png", "caption": "at top-left sits a golden rhombus", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c52_09.png", "caption": "near the upper left sits a gold square", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c35_01.png", "caption": "a green circular shape near the lower right", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c27_04.png", "caption": "there is a deep blue triangular form near the lower right", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c07_09.png", "caption": "a red box at bottom-right", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c06_02.png", "caption": "a crimson box at bottom-left", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c76_07.png", "caption": "there is a purple diamond in the top-left corner", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c34_05.png", "caption": "a vivid green circle at bottom-left", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c85_09.png", "caption": "an image of a aqua square block near the upper right", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c47_08.png", "caption": "a emerald diamond in the bottom-right corner", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c83_09.png", "caption": "an image of a aqua round disk at bottom-right", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c64_07.png", "caption": "an image of a vivid purple circle in the top-left corner", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c55_04.png", "caption": "in the bottom-right corner sits a gold box", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c59_04.png", "caption": "an image of a golden three-sided shape at bottom-right", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c40_09.png", "caption": "there is a emerald triangle at top-left", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c29_08.png", "caption": "at top-right sits a blue tilted diamond", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c75_01.png", "caption": "near the lower right sits a purple three-sided shape", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c78_02.png", "caption": "there is a purple diamond near the lower left", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c04_09.png", "caption": "an image of a red square at top-left", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c66_01.png", "caption": "a vivid purple circle near the lower left", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c62_04.png", "caption": "in the bottom-left corner sits a golden tilted diamond", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c00_03.png", "caption": "at top-left sits a red circular shape", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c25_09.png", "caption": "an image of a cobalt triangle in the top-right corner", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c94_08.png", "caption": "at bottom-left sits a aqua rhombus", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c37_02.png", "caption": "at top-right sits a green box", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c67_00.png", "caption": "at bottom-right sits a purple circular shape", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c68_01.png", "caption": "in the top-left corner sits a violet square block", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c72_07.png", "caption": "an image of a purple triangle at top-left", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c49_00.png", "caption": "a gold circle at top-right", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c41_00.png", "caption": "a vivid green triangle in the top-right corner", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c62_05.png", "caption": "there is a golden tilted diamond at bottom-left", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c09_01.png", "caption": "there is a red three-sided shape near the upper right", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c42_03.png", "caption": "an image of a emerald triangular form near the lower left", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c05_09.png", "caption": "a bright red square in the top-right corner", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c31_07.png", "caption": "at bottom-right sits a cobalt diamond", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c13_01.png", "caption": "there is a bright red tilted diamond near the upper right", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c26_07.png", "caption": "an image of a cobalt three-sided shape in the bottom-left corner", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c38_06.png", "caption": "in the bottom-left corner sits a green box", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c46_07.png", "caption": "there is a emerald diamond at bottom-left", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c04_06.png", "caption": "a bright red box near the upper left", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c78_03.png", "caption": "there is a purple diamond at bottom-left", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c42_06.png", "caption": "an image of a emerald triangular form at bottom-left", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c77_06.png", "caption": "near the upper right sits a vivid purple diamond", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c60_09.png", "caption": "an image of a gold diamond near the upper left", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c52_04.png", "caption": "a golden square at top-left", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c17_00.png", "caption": "in the top-right corner sits a cobalt round disk", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c16_09.png", "caption": "an image of a cobalt circle near the upper left", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c07_07.png", "caption": "an image of a bright red square in the bottom-right corner", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c01_00.png", "caption": "an image of a crimson round disk at top-right", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c46_08.png", "caption": "near the lower left sits a vivid green tilted diamond", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c69_06.png", "caption": "a vivid purple square in the top-right corner", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c24_02.png", "caption": "a blue triangle near the upper left", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c42_09.png", "caption": "there is a emerald triangular form at bottom-left", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c42_05.png", "caption": "in the bottom-left corner sits a green triangular form", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c48_06.png", "caption": "an image of a gold circular shape near the upper left", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c93_02.png", "caption": "near the upper right sits a cyan rhombus", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c84_03.png", "caption": "at top-left sits a teal square block", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c39_01.png", "caption": "in the bottom-right corner sits a emerald square block", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c18_08.png", "caption": "an image of a cobalt round disk near the lower left", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c71_08.png", "caption": "an image of a vivid purple square in the bottom-right corner", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c06_08.png", "caption": "in the bottom-left corner sits a crimson box", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c68_05.png", "caption": "near the upper left sits a purple square", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c25_05.png", "caption": "an image of a cobalt three-sided shape near the upper right", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c23_06.png", "caption": "there is a cobalt box at bottom-right", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c61_04.png", "caption": "there is a yellow rhombus in the top-right corner", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c43_06.png", "caption": "a vivid green triangle near the lower right", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c72_03.png", "caption": "there is a violet triangular form in the top-left corner", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c27_08.png", "caption": "there is a blue triangular form in the bottom-right corner", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c47_00.png", "caption": "near the lower right sits a vivid green diamond", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c84_09.png", "caption": "a teal box in the top-left corner", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c93_04.png", "caption": "near the upper right sits a aqua tilted diamond", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c11_00.png", "caption": "an image of a bright red triangular form at bottom-right", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c39_09.png", "caption": "there is a green box in the bottom-right corner", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c50_07.png", "caption": "an image of a gold circular shape in the bottom-left corner", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c38_02.png", "caption": "an image of a green square at bottom-left", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c70_07.png", "caption": "an image of a vivid purple box at bottom-left", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c02_03.png", "caption": "a red circular shape in the bottom-left corner", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c39_05.png", "caption": "an image of a green box at bottom-right", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c79_00.png", "caption": "there is a purple tilted diamond at bottom-right", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c54_05.png", "caption": "an image of a golden square block at bottom-left", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c43_08.png", "caption": "there is a emerald three-sided shape at bottom-right", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c35_07.png", "caption": "there is a green circular shape in the bottom-right corner", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c05_08.png", "caption": "there is a red square block in the top-right corner", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c17_08.png", "caption": "at top-right sits a deep blue circular shape", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c56_01.png", "caption": "a gold three-sided shape at top-left", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c72_04.png", "caption": "an image of a purple triangular form in the top-left corner", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c47_07.png", "caption": "in the bottom-right corner sits a vivid green tilted diamond", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c77_07.png", "caption": "a violet tilted diamond near the upper right", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c10_01.png", "caption": "an image of a red three-sided shape at bottom-left", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c68_04.png", "caption": "a purple square block near the upper left", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c25_03.png", "caption": "at top-right sits a deep blue triangle", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c60_04.png", "caption": "near the upper left sits a golden rhombus", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c31_04.png", "caption": "an image of a deep blue diamond at bottom-right", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c79_08.png", "caption": "an image of a vivid purple tilted diamond near the lower right", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c94_09.png", "caption": "an image of a aqua tilted diamond at bottom-left", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c43_04.png", "caption": "there is a green triangle at bottom-right", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c62_03.png", "caption": "there is a gold tilted diamond in the bottom-left corner", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c55_03.png", "caption": "there is a golden box near the lower right", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c63_05.png", "caption": "a golden diamond in the bottom-right corner", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c10_08.png", "caption": "there is a red three-sided shape in the bottom-left corner", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c25_00.png", "caption": "an image of a blue three-sided shape at top-right", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c80_03.png", "caption": "an image of a cyan circle near the upper left", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c54_07.png", "caption": "a golden box near the lower left", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c53_01.png", "caption": "an image of a golden square block at top-right", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c06_06.png", "caption": "there is a crimson square block at bottom-left", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c04_00.png", "caption": "an image of a crimson square near the upper left", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c62_00.png", "caption": "there is a golden tilted diamond at bottom-left", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c78_06.png", "caption": "an image of a violet rhombus at bottom-left", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c71_01.png", "caption": "a vivid purple square in the bottom-right corner", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c85_07.png", "caption": "a aqua box at top-right", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c21_07.png", "caption": "an image of a deep blue box at top-right", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c92_08.png", "caption": "in the top-left corner sits a aqua diamond", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c95_05.png", "caption": "there is a teal tilted diamond in the bottom-right corner", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c74_05.png", "caption": "at bottom-left sits a violet three-sided shape", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c64_09.png", "caption": "there is a purple circle at top-left", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c01_04.png", "caption": "an image of a crimson circle near the upper right", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c80_07.png", "caption": "an image of a cyan round disk in the top-left corner", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c81_04.png", "caption": "a aqua circular shape in the top-right corner", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c29_00.png", "caption": "a blue tilted diamond at top-right", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c88_04.png", "caption": "an image of a teal three-sided shape in the top-left corner", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c84_08.png", "caption": "at top-left sits a aqua square block", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c50_04.png", "caption": "a yellow circle in the bottom-left corner", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c45_03.png", "caption": "an image of a vivid green diamond at top-right", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c66_00.png", "caption": "at bottom-left sits a purple circular shape", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c70_09.png", "caption": "there is a violet square near the lower left", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c29_05.png", "caption": "at top-right sits a cobalt diamond", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c08_02.png", "caption": "an image of a red three-sided shape near the upper left", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c67_02.png", "caption": "there is a purple round disk near the lower right", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c58_00.png", "caption": "an image of a gold triangular form in the bottom-left corner", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c93_05.png", "caption": "an image of a cyan tilted diamond near the upper right", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c00_02.png", "caption": "there is a bright red circular shape near the upper left", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c61_06.png", "caption": "there is a yellow tilted diamond in the top-right corner", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c66_07.png", "caption": "an image of a purple circle in the bottom-left corner", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c38_03.png", "caption": "there is a green box in the bottom-left corner", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c91_03.png", "caption": "an image of a cyan triangular form in the bottom-right corner", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c33_08.png", "caption": "a green round disk near the upper right", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c46_01.png", "caption": "an image of a emerald diamond in the bottom-left corner", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c40_07.png", "caption": "a emerald triangle in the top-left corner", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c15_08.png", "caption": "a red diamond at bottom-right", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c78_07.png", "caption": "there is a vivid purple rhombus at bottom-left", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c77_02.png", "caption": "in the top-right corner sits a violet tilted diamond", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c51_02.png", "caption": "an image of a gold circular shape in the bottom-right corner", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c20_06.png", "caption": "at top-left sits a cobalt square block", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c17_01.png", "caption": "there is a blue circle near the upper right", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c82_00.png", "caption": "in the bottom-left corner sits a cyan circular shape", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c38_04.png", "caption": "a vivid green box in the bottom-left corner", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c90_04.png", "caption": "in the bottom-left corner sits a aqua triangular form", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c28_01.png", "caption": "a cobalt diamond at top-left", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c12_09.png", "caption": "an image of a red rhombus at top-left", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c34_07.png", "caption": "a emerald round disk at bottom-left", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c92_02.png", "caption": "a aqua diamond in the top-left corner", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c17_07.png", "caption": "an image of a deep blue circular shape near the upper right", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c37_03.png", "caption": "there is a green square at top-right", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c73_09.png", "caption": "an image of a vivid purple triangular form in the top-right corner", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c31_05.png", "caption": "there is a blue tilted diamond at bottom-right", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c81_01.png", "caption": "there is a aqua circle in the top-right corner", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c23_05.png", "caption": "at bottom-right sits a deep blue square block", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c03_06.png", "caption": "there is a crimson round disk near the lower right", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c74_07.png", "caption": "there is a violet triangle at bottom-left", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c28_07.png", "caption": "an image of a cobalt tilted diamond in the top-left corner", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c75_08.png", "caption": "an image of a vivid purple three-sided shape in the bottom-right corner", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c31_08.png", "caption": "a cobalt tilted diamond in the bottom-right corner", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c81_02.png", "caption": "a aqua round disk in the top-right corner", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c72_01.png", "caption": "a violet triangular form near the upper left", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c44_05.png", "caption": "there is a emerald rhombus in the top-left corner", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c92_03.png", "caption": "there is a cyan diamond near the upper left", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c50_03.png", "caption": "at bottom-left sits a gold round disk", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c88_07.png", "caption": "a aqua three-sided shape in the top-left corner", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c90_01.png", "caption": "a cyan triangular form at bottom-left", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c28_02.png", "caption": "in the top-left corner sits a deep blue rhombus", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c91_09.png", "caption": "in the bottom-right corner sits a teal triangle", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c01_07.png", "caption": "there is a bright red circle near the upper right", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c49_08.png", "caption": "an image of a gold round disk in the top-right corner", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c27_07.png", "caption": "an image of a deep blue triangular form at bottom-right", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c09_00.png", "caption": "near the upper right sits a crimson triangular form", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c54_03.png", "caption": "in the bottom-left corner sits a gold square", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c79_02.png", "caption": "there is a vivid purple diamond near the lower right", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c42_02.png", "caption": "a green triangular form in the bottom-left corner", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c41_03.png", "caption": "an image of a emerald triangle at top-right", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c91_07.png", "caption": "a cyan triangle near the lower right", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c85_05.png", "caption": "a cyan square block at top-right", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c42_08.png", "caption": "there is a green triangular form at bottom-left", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c76_03.png", "caption": "near the upper left sits a purple diamond", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c32_05.png", "caption": "a emerald round disk in the top-left corner", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c77_00.png", "caption": "at top-right sits a vivid purple rhombus", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c51_03.png", "caption": "near the lower right sits a gold round disk", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c80_01.png", "caption": "a teal circle near the upper left", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c80_05.png", "caption": "near the upper left sits a teal circular shape", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c71_06.png", "caption": "an image of a vivid purple square at bottom-right", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c24_05.png", "caption": "an image of a blue three-sided shape near the upper left", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c59_08.png", "caption": "a golden three-sided shape at bottom-right", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c00_06.png", "caption": "a crimson circle in the top-left corner", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c77_09.png", "caption": "a violet rhombus near the upper right", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c41_01.png", "caption": "near the upper right sits a vivid green triangular form", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c12_04.png", "caption": "an image of a crimson tilted diamond in the top-left corner", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c68_02.png", "caption": "an image of a purple square block near the upper left", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c06_01.png", "caption": "in the bottom-left corner sits a crimson square", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c24_04.png", "caption": "at top-left sits a cobalt three-sided shape", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c48_08.png", "caption": "an image of a yellow circle at top-left", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c32_01.png", "caption": "an image of a emerald round disk in the top-left corner", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c22_03.png", "caption": "an image of a deep blue square block in the bottom-left corner", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c33_06.png", "caption": "a green circular shape in the top-right corner", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c29_09.png", "caption": "an image of a blue tilted diamond near the upper right", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c74_01.png", "caption": "a vivid purple three-sided shape near the lower left", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c22_02.png", "caption": "there is a blue box at bottom-left", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c56_09.png", "caption": "a gold three-sided shape near the upper left", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c44_08.png", "caption": "near the upper left sits a vivid green tilted diamond", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c15_07.png", "caption": "a red rhombus in the bottom-right corner", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c11_04.png", "caption": "at bottom-right sits a bright red triangular form", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c83_04.png", "caption": "a cyan round disk near the lower right", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c76_09.png", "caption": "near the upper left sits a vivid purple tilted diamond", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c27_09.png", "caption": "an image of a cobalt triangular form at bottom-right", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c52_03.png", "caption": "in the top-left corner sits a golden box", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c14_06.png", "caption": "there is a bright red diamond at bottom-left", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c77_04.png", "caption": "an image of a purple tilted diamond in the top-right corner", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c81_06.png", "caption": "a aqua circular shape in the top-right corner", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c79_03.png", "caption": "there is a vivid purple tilted diamond near the lower right", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c63_09.png", "caption": "an image of a gold diamond in the bottom-right corner", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c82_03.png", "caption": "there is a aqua round disk at bottom-left", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c26_06.png", "caption": "a blue three-sided shape near the lower left", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c29_03.png", "caption": "an image of a deep blue diamond at top-right", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c32_07.png", "caption": "there is a emerald circular shape at top-left", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c73_08.png", "caption": "a vivid purple three-sided shape at top-right", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c26_02.png", "caption": "there is a blue three-sided shape in the bottom-left corner", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c10_02.png", "caption": "in the bottom-left corner sits a crimson triangular form", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c22_09.png", "caption": "a blue square block near the lower left", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c38_05.png", "caption": "an image of a emerald square block at bottom-left", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c93_09.png", "caption": "a cyan tilted diamond at top-right", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c51_00.png", "caption": "at bottom-right sits a yellow circular shape", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c12_05.png", "caption": "a red diamond near the upper left", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c47_09.png", "caption": "an image of a emerald rhombus in the bottom-right corner", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c46_00.png", "caption": "there is a vivid green rhombus near the lower left", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c61_07.png", "caption": "an image of a gold rhombus in the top-right corner", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c01_03.png", "caption": "in the top-right corner sits a red circular shape", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c16_06.png", "caption": "an image of a deep blue round disk at top-left", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c35_09.png", "caption": "in the bottom-right corner sits a emerald round disk", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c82_06.png", "caption": "in the bottom-left corner sits a aqua circular shape", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c19_06.png", "caption": "a deep blue round disk near the lower right", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c40_04.png", "caption": "a green three-sided shape at top-left", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c12_00.png", "caption": "an image of a bright red diamond in the top-left corner", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c61_02.png", "caption": "there is a gold rhombus near the upper right", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c48_07.png", "caption": "an image of a gold round disk in the top-left corner", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c83_02.png", "caption": "an image of a teal circle at bottom-right", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c23_04.png", "caption": "at bottom-right sits a cobalt square block", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c07_03.png", "caption": "an image of a red box at bottom-right", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c10_03.png", "caption": "a red triangular form at bottom-left", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c55_02.png", "caption": "a yellow square block at bottom-right", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c34_09.png", "caption": "a emerald circular shape near the lower left", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c36_02.png", "caption": "at top-left sits a vivid green square", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c59_06.png", "caption": "in the bottom-right corner sits a golden three-sided shape", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c53_04.png", "caption": "there is a yellow square near the upper right", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c13_02.png", "caption": "an image of a red rhombus near the upper right", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c14_00.png", "caption": "there is a bright red rhombus at bottom-left", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c41_05.png", "caption": "near the upper right sits a green triangular form", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c94_06.png", "caption": "a cyan rhombus at bottom-left", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c70_02.png", "caption": "at bottom-left sits a vivid purple square", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c57_07.png", "caption": "a golden triangle in the top-right corner", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c19_07.png", "caption": "a cobalt circular shape at bottom-right", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c00_08.png", "caption": "there is a red circular shape at top-left", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c66_06.png", "caption": "an image of a vivid purple circular shape at bottom-left", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c46_03.png", "caption": "there is a green rhombus at bottom-left", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c76_06.png", "caption": "an image of a violet tilted diamond near the upper left", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c11_08.png", "caption": "a bright red triangular form near the lower right", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c36_03.png", "caption": "an image of a emerald box in the top-left corner", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c32_03.png", "caption": "a vivid green circle near the upper left", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c61_00.png", "caption": "in the top-right corner sits a golden rhombus", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c16_07.png", "caption": "near the upper left sits a deep blue circle", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c12_08.png", "caption": "an image of a bright red rhombus at top-left", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c42_07.png", "caption": "a green triangular form near the lower left", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c09_08.png", "caption": "an image of a red triangle near the upper right", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c04_04.png", "caption": "an image of a crimson square at top-left", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c20_00.png", "caption": "there is a cobalt square in the top-left corner", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c38_01.png", "caption": "a vivid green square block in the bottom-left corner", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c04_07.png", "caption": "there is a bright red square block near the upper left", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c24_03.png", "caption": "at top-left sits a cobalt triangular form", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c41_07.png", "caption": "a vivid green three-sided shape in the top-right corner", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c94_05.png", "caption": "there is a cyan rhombus near the lower left", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c24_07.png", "caption": "a blue triangle in the top-left corner", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c66_02.png", "caption": "there is a vivid purple circle in the bottom-left corner", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c69_00.png", "caption": "at top-right sits a purple square", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c27_06.png", "caption": "a deep blue triangular form at bottom-right", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c17_02.png", "caption": "at top-right sits a deep blue circle", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c52_01.png", "caption": "an image of a gold square block at top-left", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c18_09.png", "caption": "a cobalt circle at bottom-left", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c46_09.png", "caption": "an image of a vivid green tilted diamond at bottom-left", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c73_02.png", "caption": "an image of a vivid purple triangular form in the top-right corner", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c35_00.png", "caption": "an image of a emerald circle at bottom-right", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c55_00.png", "caption": "near the lower right sits a yellow square block", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c80_08.png", "caption": "near the upper left sits a teal circle", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c56_02.png", "caption": "a golden triangular form in the top-left corner", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c55_01.png", "caption": "an image of a golden square at bottom-right", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c83_08.png", "caption": "a aqua round disk at bottom-right", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c45_05.png", "caption": "an image of a emerald diamond near the upper right", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c23_01.png", "caption": "an image of a deep blue square block in the bottom-right corner", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c17_05.png", "caption": "near the upper right sits a blue circle", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c93_00.png", "caption": "at top-right sits a aqua rhombus", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c33_01.png", "caption": "in the top-right corner sits a green circle", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c47_02.png", "caption": "a emerald diamond in the bottom-right corner", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c37_09.png", "caption": "at top-right sits a emerald box", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c12_01.png", "caption": "a crimson diamond near the upper left", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c74_08.png", "caption": "near the lower left sits a purple triangular form", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c56_04.png", "caption": "an image of a gold triangle at top-left", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c06_04.png", "caption": "in the bottom-left corner sits a bright red square", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c25_02.png", "caption": "a cobalt three-sided shape near the upper right", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c48_03.png", "caption": "an image of a gold round disk near the upper left", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c04_08.png", "caption": "an image of a crimson square block in the top-left corner", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c89_03.png", "caption": "a teal triangular form at top-right", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c78_00.png", "caption": "near the lower left sits a violet rhombus", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c47_06.png", "caption": "in the bottom-right corner sits a green diamond", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c46_05.png", "caption": "an image of a green diamond in the bottom-left corner", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c67_03.png", "caption": "a violet circle near the lower right", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c95_08.png", "caption": "a cyan rhombus near the lower right", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c25_08.png", "caption": "an image of a blue triangle in the top-right corner", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c13_04.png", "caption": "an image of a bright red rhombus at top-right", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c64_06.png", "caption": "there is a purple circle in the top-left corner", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c60_07.png", "caption": "there is a yellow rhombus at top-left", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c70_06.png", "caption": "in the bottom-left corner sits a purple square block", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c00_09.png", "caption": "there is a bright red round disk in the top-left corner", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c19_00.png", "caption": "a deep blue circle near the lower right", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c87_03.png", "caption": "an image of a cyan box near the lower right", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c29_02.png", "caption": "a deep blue rhombus at top-right", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c55_06.png", "caption": "there is a gold square block at bottom-right", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c87_01.png", "caption": "a teal square block near the lower right", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c81_03.png", "caption": "there is a cyan circle in the top-right corner", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c28_00.png", "caption": "there is a cobalt rhombus near the upper left", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c75_07.png", "caption": "there is a purple three-sided shape in the bottom-right corner", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c45_08.png", "caption": "in the top-right corner sits a vivid green rhombus", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c11_07.png", "caption": "an image of a crimson triangular form near the lower right", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c90_06.png", "caption": "near the lower left sits a cyan triangular form", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c02_04.png", "caption": "a bright red round disk near the lower left", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c04_03.png", "caption": "there is a crimson box at top-left", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c62_02.png", "caption": "an image of a yellow tilted diamond at bottom-left", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c02_00.png", "caption": "a bright red round disk near the lower left", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c49_01.png", "caption": "a gold circular shape near the upper right", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c14_07.png", "caption": "an image of a crimson tilted diamond near the lower left", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c83_01.png", "caption": "there is a cyan round disk at bottom-right", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c60_01.png", "caption": "there is a yellow tilted diamond in the top-left corner", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c95_01.png", "caption": "near the lower right sits a aqua diamond", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c48_01.png", "caption": "an image of a golden round disk at top-left", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c54_08.png", "caption": "there is a yellow box at bottom-left", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c85_06.png", "caption": "a aqua box in the top-right corner", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c79_01.png", "caption": "an image of a vivid purple tilted diamond at bottom-right", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c89_02.png", "caption": "there is a aqua triangular form at top-right", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c36_01.png", "caption": "a vivid green square block in the top-left corner", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c69_02.png", "caption": "near the upper right sits a violet box", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c10_09.png", "caption": "an image of a red triangular form in the bottom-left corner", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c74_03.png", "caption": "in the bottom-left corner sits a vivid purple triangle", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c65_04.png", "caption": "at top-right sits a violet circular shape", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c73_04.png", "caption": "an image of a violet triangle at top-right", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c45_06.png", "caption": "there is a vivid green rhombus in the top-right corner", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c87_02.png", "caption": "a aqua box at bottom-right", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c77_03.png", "caption": "an image of a violet diamond in the top-right corner", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c30_04.png", "caption": "a blue rhombus at bottom-left", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c95_09.png", "caption": "at bottom-right sits a teal diamond", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c78_08.png", "caption": "a vivid purple diamond at bottom-left", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c10_06.png", "caption": "near the lower left sits a red triangular form", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c11_03.png", "caption": "an image of a crimson triangular form at bottom-right", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c33_05.png", "caption": "near the upper right sits a emerald circular shape", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c49_06.png", "caption": "a golden circle in the top-right corner", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c06_05.png", "caption": "in the bottom-left corner sits a red square", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c59_03.png", "caption": "in the bottom-right corner sits a yellow triangle", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c86_06.png", "caption": "in the bottom-left corner sits a teal square block", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c73_03.png", "caption": "near the upper right sits a violet triangle", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c61_05.png", "caption": "an image of a yellow tilted diamond near the upper right", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c35_02.png", "caption": "a vivid green circle at bottom-right", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c36_04.png", "caption": "a emerald square in the top-left corner", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c71_05.png", "caption": "an image of a vivid purple square block near the lower right", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c63_07.png", "caption": "a yellow tilted diamond near the lower right", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c41_04.png", "caption": "a green triangular form near the upper right", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c50_00.png", "caption": "a golden round disk in the bottom-left corner", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c39_02.png", "caption": "near the lower right sits a green box", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c85_08.png", "caption": "a aqua square at top-right", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c50_02.png", "caption": "near the lower left sits a yellow circle", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c91_00.png", "caption": "there is a aqua triangle in the bottom-right corner", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c19_02.png", "caption": "a blue circular shape near the lower right", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c49_03.png", "caption": "a golden round disk near the upper right", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c52_07.png", "caption": "there is a gold box at top-left", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c01_05.png", "caption": "a crimson round disk at top-right", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c68_06.png", "caption": "an image of a vivid purple box at top-left", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c29_04.png", "caption": "a cobalt rhombus at top-right", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c31_02.png", "caption": "at bottom-right sits a blue tilted diamond", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c16_04.png", "caption": "an image of a cobalt round disk in the top-left corner", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c13_05.png", "caption": "an image of a red diamond in the top-right corner", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c11_01.png", "caption": "there is a crimson three-sided shape near the lower right", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c01_08.png", "caption": "an image of a red circle near the upper right", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c89_04.png", "caption": "in the top-right corner sits a aqua triangular form", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c00_07.png", "caption": "an image of a red circle near the upper left", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c18_01.png", "caption": "an image of a blue circular shape near the lower left", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c28_09.png", "caption": "an image of a blue rhombus at top-left", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c49_05.png", "caption": "an image of a yellow round disk near the upper right", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c18_07.png", "caption": "an image of a cobalt circular shape at bottom-left", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c11_05.png", "caption": "an image of a bright red triangle in the bottom-right corner", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c76_04.png", "caption": "an image of a vivid purple tilted diamond in the top-left corner", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c30_03.png", "caption": "a deep blue rhombus in the bottom-left corner", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c84_06.png", "caption": "an image of a teal square in the top-left corner", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c64_00.png", "caption": "an image of a purple circle near the upper left", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c43_03.png", "caption": "there is a green triangle at bottom-right", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c35_05.png", "caption": "in the bottom-right corner sits a emerald circle", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c55_09.png", "caption": "there is a golden square block near the lower right", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c87_04.png", "caption": "near the lower right sits a teal box", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c90_09.png", "caption": "in the bottom-left corner sits a cyan triangular form", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c89_05.png", "caption": "there is a cyan three-sided shape at top-right", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c36_05.png", "caption": "a green square block near the upper left", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c42_01.png", "caption": "there is a vivid green triangle in the bottom-left corner", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c58_03.png", "caption": "a golden triangular form at bottom-left", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c15_05.png", "caption": "a crimson tilted diamond in the bottom-right corner", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c40_05.png", "caption": "an image of a emerald triangular form in the top-left corner", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c66_03.png", "caption": "a purple round disk at bottom-left", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c44_02.png", "caption": "there is a vivid green tilted diamond in the top-left corner", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c21_09.png", "caption": "an image of a deep blue square near the upper right", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c22_01.png", "caption": "an image of a cobalt box at bottom-left", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c03_07.png", "caption": "a crimson circle at bottom-right", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c33_04.png", "caption": "a green round disk in the top-right corner", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c02_05.png", "caption": "there is a bright red circular shape in the bottom-left corner", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c45_02.png", "caption": "an image of a vivid green rhombus at top-right", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c36_09.png", "caption": "near the upper left sits a emerald box", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c08_09.png", "caption": "a crimson three-sided shape at top-left", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c00_04.png", "caption": "an image of a bright red circle in the top-left corner", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c59_05.png", "caption": "in the bottom-right corner sits a yellow triangular form", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c81_08.png", "caption": "there is a aqua circular shape in the top-right corner", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c66_05.png", "caption": "at bottom-left sits a vivid purple round disk", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c13_08.png", "caption": "an image of a bright red rhombus in the top-right corner", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c66_09.png", "caption": "an image of a vivid purple circle at bottom-left", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c39_00.png", "caption": "an image of a vivid green square near the lower right", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c20_02.png", "caption": "at top-left sits a blue box", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c09_05.png", "caption": "in the top-right corner sits a bright red three-sided shape", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c76_08.png", "caption": "near the upper left sits a violet rhombus", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c08_03.png", "caption": "a bright red three-sided shape at top-left", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c47_05.png", "caption": "near the lower right sits a vivid green diamond", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c05_00.png", "caption": "in the top-right corner sits a crimson square", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c01_02.png", "caption": "an image of a red circle near the upper right", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c43_00.png", "caption": "a vivid green triangular form at bottom-right", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c16_03.png", "caption": "a blue round disk in the top-left corner", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c49_02.png", "caption": "at top-right sits a yellow circular shape", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c94_01.png", "caption": "a aqua rhombus at bottom-left", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c23_03.png", "caption": "a deep blue box near the lower right", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c58_09.png", "caption": "an image of a gold three-sided shape in the bottom-left corner", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c60_08.png", "caption": "at top-left sits a gold diamond", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c67_06.png", "caption": "a violet round disk near the lower right", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c32_08.png", "caption": "an image of a emerald round disk near the upper left", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c58_04.png", "caption": "a gold triangular form at bottom-left", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c01_09.png", "caption": "in the top-right corner sits a red circular shape", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c60_05.png", "caption": "an image of a golden diamond at top-left", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c47_01.png", "caption": "an image of a vivid green tilted diamond near the lower right", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c51_08.png", "caption": "a golden circle near the lower right", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c72_06.png", "caption": "near the upper left sits a violet triangle", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c74_09.png", "caption": "there is a purple triangle in the bottom-left corner", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c34_01.png", "caption": "in the bottom-left corner sits a emerald round disk", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c24_06.png", "caption": "at top-left sits a deep blue triangular form", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c71_00.png", "caption": "an image of a vivid purple box in the bottom-right corner", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c68_03.png", "caption": "near the upper left sits a vivid purple square", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c88_01.png", "caption": "there is a teal triangle at top-left", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c70_08.png", "caption": "a purple square at bottom-left", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c67_04.png", "caption": "there is a violet round disk at bottom-right", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c67_05.png", "caption": "near the lower right sits a vivid purple circular shape", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c04_01.png", "caption": "an image of a red box near the upper left", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c56_05.png", "caption": "an image of a yellow triangular form at top-left", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c03_01.png", "caption": "at bottom-right sits a bright red circle", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c22_05.png", "caption": "an image of a cobalt box near the lower left", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c95_02.png", "caption": "there is a teal rhombus near the lower right", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c64_01.png", "caption": "an image of a vivid purple circular shape at top-left", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c27_03.png", "caption": "a cobalt triangular form in the bottom-right corner", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c30_06.png", "caption": "there is a blue rhombus in the bottom-left corner", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c12_07.png", "caption": "there is a crimson tilted diamond in the top-left corner", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c87_07.png", "caption": "near the lower right sits a teal square", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c69_04.png", "caption": "a purple box at top-right", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c37_05.png", "caption": "an image of a vivid green square at top-right", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c49_07.png", "caption": "in the top-right corner sits a gold circular shape", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c86_09.png", "caption": "an image of a aqua box at bottom-left", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c36_06.png", "caption": "there is a green square block at top-left", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c30_07.png", "caption": "near the lower left sits a deep blue diamond", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c62_08.png", "caption": "there is a yellow tilted diamond near the lower left", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c10_00.png", "caption": "in the bottom-left corner sits a bright red three-sided shape", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c30_09.png", "caption": "there is a blue rhombus at bottom-left", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c90_02.png", "caption": "there is a teal triangle in the bottom-left corner", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c75_05.png", "caption": "at bottom-right sits a purple triangular form", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c69_05.png", "caption": "there is a purple square in the top-right corner", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c95_07.png", "caption": "an image of a cyan rhombus at bottom-right", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c85_03.png", "caption": "an image of a teal square block at top-right", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c63_06.png", "caption": "there is a golden rhombus in the bottom-right corner", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c90_08.png", "caption": "there is a aqua three-sided shape in the bottom-left corner", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c83_07.png", "caption": "there is a aqua circle near the lower right", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c15_00.png", "caption": "there is a bright red diamond at bottom-right", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c65_07.png", "caption": "a purple circular shape near the upper right", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c31_06.png", "caption": "a deep blue tilted diamond at bottom-right", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c40_06.png", "caption": "a emerald triangular form near the upper left", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c29_07.png", "caption": "an image of a deep blue tilted diamond in the top-right corner", "class_id": 29, "color": "blue", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c52_02.png", "caption": "there is a golden square block in the top-left corner", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c82_07.png", "caption": "an image of a teal round disk in the bottom-left corner", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c15_02.png", "caption": "a red rhombus in the bottom-right corner", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c57_09.png", "caption": "there is a yellow triangle in the top-right corner", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c13_00.png", "caption": "a red tilted diamond in the top-right corner", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c44_03.png", "caption": "near the upper left sits a green diamond", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c26_01.png", "caption": "a cobalt triangular form at bottom-left", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c84_05.png", "caption": "an image of a aqua square near the upper left", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c87_09.png", "caption": "at bottom-right sits a teal square", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c34_06.png", "caption": "a vivid green round disk at bottom-left", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c34_08.png", "caption": "an image of a green round disk near the lower left", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c85_04.png", "caption": "in the top-right corner sits a aqua square block", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c82_05.png", "caption": "there is a aqua circular shape in the bottom-left corner", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c41_09.png", "caption": "there is a vivid green triangular form at top-right", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c02_07.png", "caption": "a red round disk at bottom-left", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c56_06.png", "caption": "a golden three-sided shape near the upper left", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c22_06.png", "caption": "near the lower left sits a deep blue square block", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c61_03.png", "caption": "an image of a gold rhombus at top-right", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c07_02.png", "caption": "at bottom-right sits a red square", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c70_00.png", "caption": "an image of a vivid purple square block in the bottom-left corner", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c87_08.png", "caption": "an image of a cyan square block near the lower right", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c08_00.png", "caption": "near the upper left sits a crimson three-sided shape", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c89_07.png", "caption": "in the top-right corner sits a teal triangle", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c81_09.png", "caption": "an image of a teal circle at top-right", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c56_00.png", "caption": "in the top-left corner sits a gold three-sided shape", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c80_04.png", "caption": "there is a cyan circular shape at top-left", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c86_04.png", "caption": "a aqua square block at bottom-left", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c65_01.png", "caption": "an image of a purple round disk near the upper right", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c70_04.png", "caption": "a violet square block at bottom-left", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c88_00.png", "caption": "near the upper left sits a aqua three-sided shape", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c32_00.png", "caption": "a emerald circular shape in the top-left corner", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c44_00.png", "caption": "an image of a emerald diamond near the upper left", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c69_09.png", "caption": "at top-right sits a purple square", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c08_01.png", "caption": "near the upper left sits a bright red three-sided shape", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c03_00.png", "caption": "a crimson circle in the bottom-right corner", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c21_01.png", "caption": "an image of a blue box near the upper right", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c94_02.png", "caption": "a teal tilted diamond near the lower left", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c48_04.png", "caption": "at top-left sits a golden circle", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c53_05.png", "caption": "there is a golden square in the top-right corner", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c71_04.png", "caption": "near the lower right sits a vivid purple box", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c31_03.png", "caption": "an image of a deep blue diamond in the bottom-right corner", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c95_04.png", "caption": "at bottom-right sits a cyan diamond", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c58_02.png", "caption": "a gold three-sided shape at bottom-left", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c77_01.png", "caption": "an image of a violet diamond near the upper right", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c09_04.png", "caption": "at top-right sits a red triangle", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c65_05.png", "caption": "at top-right sits a vivid purple circular shape", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c23_07.png", "caption": "near the lower right sits a blue square", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c08_06.png", "caption": "an image of a bright red triangular form at top-left", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c53_09.png", "caption": "near the upper right sits a yellow box", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c74_00.png", "caption": "at bottom-left sits a vivid purple triangular form", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c65_02.png", "caption": "in the top-right corner sits a violet round disk", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c19_09.png", "caption": "in the bottom-right corner sits a blue circular shape", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c90_07.png", "caption": "at bottom-left sits a cyan three-sided shape", "class_id": 90, "color": "cyan", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c15_01.png", "caption": "at bottom-right sits a bright red tilted diamond", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c36_00.png", "caption": "at top-left sits a emerald square", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c22_07.png", "caption": "a cobalt square in the bottom-left corner", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c89_08.png", "caption": "a cyan triangle at top-right", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c89_06.png", "caption": "an image of a teal triangular form at top-right", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c95_03.png", "caption": "a cyan diamond in the bottom-right corner", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c10_07.png", "caption": "near the lower left sits a bright red triangular form", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c22_00.png", "caption": "there is a deep blue box at bottom-left", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c32_09.png", "caption": "an image of a green circle at top-left", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c17_03.png", "caption": "there is a deep blue circle near the upper right", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c22_08.png", "caption": "at bottom-left sits a deep blue box", "class_id": 22, "color": "blue", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c55_07.png", "caption": "an image of a golden square at bottom-right", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c01_06.png", "caption": "an image of a bright red circular shape near the upper right", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c92_09.png", "caption": "a aqua tilted diamond near the upper left", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c39_03.png", "caption": "a green box at bottom-right", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c34_03.png", "caption": "at bottom-left sits a green circular shape", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c08_05.png", "caption": "there is a crimson triangular form in the top-left corner", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c20_08.png", "caption": "there is a blue square block at top-left", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c09_03.png", "caption": "at top-right sits a crimson three-sided shape", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c57_05.png", "caption": "a golden three-sided shape in the top-right corner", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c69_03.png", "caption": "in the top-right corner sits a violet box", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c88_05.png", "caption": "a cyan triangular form in the top-left corner", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c20_05.png", "caption": "near the upper left sits a blue box", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c54_06.png", "caption": "a yellow box in the bottom-left corner", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c03_05.png", "caption": "a crimson circular shape in the bottom-right corner", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c46_04.png", "caption": "at bottom-left sits a emerald tilted diamond", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c57_01.png", "caption": "an image of a golden triangular form in the top-right corner", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c01_01.png", "caption": "near the upper right sits a crimson circular shape", "class_id": 1, "color": "red", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c43_01.png", "caption": "there is a emerald triangle near the lower right", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c20_04.png", "caption": "there is a deep blue box near the upper left", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c83_05.png", "caption": "there is a teal circular shape near the lower right", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c89_01.png", "caption": "a cyan triangular form at top-right", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c39_04.png", "caption": "a green square block near the lower right", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c14_02.png", "caption": "a red rhombus at bottom-left", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c71_03.png", "caption": "a vivid purple square block at bottom-right", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c26_05.png", "caption": "in the bottom-left corner sits a deep blue three-sided shape", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c16_00.png", "caption": "an image of a blue circle in the top-left corner", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c72_05.png", "caption": "an image of a vivid purple three-sided shape near the upper left", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c03_02.png", "caption": "at bottom-right sits a red circle", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c72_02.png", "caption": "in the top-left corner sits a vivid purple triangular form", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c37_01.png", "caption": "near the upper right sits a vivid green box", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c89_09.png", "caption": "there is a aqua triangle near the upper right", "class_id": 89, "color": "cyan", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c03_09.png", "caption": "an image of a crimson circle in the bottom-right corner", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c06_00.png", "caption": "there is a red box in the bottom-left corner", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c56_03.png", "caption": "a golden three-sided shape in the top-left corner", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c21_00.png", "caption": "there is a blue square near the upper right", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c07_04.png", "caption": "there is a crimson square at bottom-right", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c74_04.png", "caption": "there is a purple triangular form near the lower left", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c23_00.png", "caption": "in the bottom-right corner sits a deep blue box", "class_id": 23, "color": "blue", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c79_07.png", "caption": "in the bottom-right corner sits a vivid purple rhombus", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c32_06.png", "caption": "there is a green round disk at top-left", "class_id": 32, "color": "green", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c57_04.png", "caption": "there is a golden three-sided shape near the upper right", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c26_03.png", "caption": "there is a cobalt three-sided shape in the bottom-left corner", "class_id": 26, "color": "blue", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c40_03.png", "caption": "an image of a emerald triangle near the upper left", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c88_08.png", "caption": "a teal triangular form near the upper left", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c33_02.png", "caption": "in the top-right corner sits a green circular shape", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c41_06.png", "caption": "an image of a green three-sided shape at top-right", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c41_02.png", "caption": "an image of a green three-sided shape at top-right", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c21_06.png", "caption": "there is a cobalt square block near the upper right", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c58_06.png", "caption": "there is a gold triangle in the bottom-left corner", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c03_08.png", "caption": "an image of a bright red circle near the lower right", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c44_01.png", "caption": "a emerald diamond near the upper left", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c59_07.png", "caption": "at bottom-right sits a gold triangular form", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c06_09.png", "caption": "there is a bright red square in the bottom-left corner", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c92_07.png", "caption": "a cyan rhombus in the top-left corner", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c37_07.png", "caption": "there is a emerald square block at top-right", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c25_07.png", "caption": "there is a blue triangle at top-right", "class_id": 25, "color": "blue", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c57_08.png", "caption": "in the top-right corner sits a gold three-sided shape", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c67_09.png", "caption": "an image of a vivid purple circular shape near the lower right", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c81_05.png", "caption": "an image of a cyan circle in the top-right corner", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c44_07.png", "caption": "a vivid green rhombus in the top-left corner", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c88_06.png", "caption": "an image of a aqua triangular form near the upper left", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c35_04.png", "caption": "an image of a emerald round disk near the lower right", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c20_09.png", "caption": "an image of a blue box in the top-left corner", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c62_07.png", "caption": "near the lower left sits a yellow tilted diamond", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c81_00.png", "caption": "there is a aqua round disk in the top-right corner", "class_id": 81, "color": "cyan", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c18_03.png", "caption": "a cobalt round disk in the bottom-left corner", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c10_04.png", "caption": "an image of a crimson three-sided shape in the bottom-left corner", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c82_08.png", "caption": "there is a cyan circle in the bottom-left corner", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c75_09.png", "caption": "an image of a violet three-sided shape at bottom-right", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c00_00.png", "caption": "at top-left sits a red circular shape", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c87_00.png", "caption": "there is a cyan box near the lower right", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c07_01.png", "caption": "a bright red box in the bottom-right corner", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c80_02.png", "caption": "at top-left sits a teal circular shape", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c57_06.png", "caption": "at top-right sits a gold triangular form", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c41_08.png", "caption": "at top-right sits a emerald triangular form", "class_id": 41, "color": "green", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c06_07.png", "caption": "in the bottom-left corner sits a crimson square", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c35_08.png", "caption": "an image of a vivid green round disk near the lower right", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c54_04.png", "caption": "there is a yellow box in the bottom-left corner", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c55_08.png", "caption": "an image of a golden square block at bottom-right", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c28_06.png", "caption": "in the top-left corner sits a cobalt rhombus", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c19_08.png", "caption": "in the bottom-right corner sits a blue circle", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c65_00.png", "caption": "a violet circular shape at top-right", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c18_05.png", "caption": "a blue circle near the lower left", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c86_05.png", "caption": "an image of a aqua square at bottom-left", "class_id": 86, "color": "cyan", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c82_09.png", "caption": "a aqua circle at bottom-left", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c77_05.png", "caption": "there is a purple tilted diamond near the upper right", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c92_06.png", "caption": "an image of a teal tilted diamond in the top-left corner", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c38_09.png", "caption": "at bottom-left sits a emerald box", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c38_07.png", "caption": "in the bottom-left corner sits a emerald square", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c28_05.png", "caption": "an image of a cobalt rhombus near the upper left", "class_id": 28, "color": "blue", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c38_08.png", "caption": "there is a emerald box near the lower left", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c53_08.png", "caption": "an image of a gold square at top-right", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c05_01.png", "caption": "there is a red box at top-right", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c62_06.png", "caption": "at bottom-left sits a gold tilted diamond", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c69_07.png", "caption": "there is a purple square near the upper right", "class_id": 69, "color": "purple", "shape": "square", "region": "top-right"}
+{"image": "images/train/c71_09.png", "caption": "near the lower right sits a purple square", "class_id": 71, "color": "purple", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c24_09.png", "caption": "in the top-left corner sits a cobalt triangle", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c15_09.png", "caption": "there is a bright red tilted diamond at bottom-right", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c93_07.png", "caption": "there is a teal rhombus at top-right", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c05_05.png", "caption": "a red box near the upper right", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c95_00.png", "caption": "there is a aqua diamond near the lower right", "class_id": 95, "color": "cyan", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c03_03.png", "caption": "there is a red round disk at bottom-right", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c68_00.png", "caption": "an image of a purple square in the top-left corner", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c20_07.png", "caption": "a blue square block in the top-left corner", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c49_04.png", "caption": "a yellow circle in the top-right corner", "class_id": 49, "color": "gold", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c91_02.png", "caption": "an image of a aqua triangle at bottom-right", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c45_04.png", "caption": "near the upper right sits a green diamond", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c92_04.png", "caption": "near the upper left sits a cyan tilted diamond", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c13_09.png", "caption": "at top-right sits a bright red diamond", "class_id": 13, "color": "red", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c30_08.png", "caption": "an image of a blue rhombus near the lower left", "class_id": 30, "color": "blue", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c37_04.png", "caption": "at top-right sits a vivid green box", "class_id": 37, "color": "green", "shape": "square", "region": "top-right"}
+{"image": "images/train/c27_00.png", "caption": "a cobalt three-sided shape near the lower right", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c14_03.png", "caption": "a crimson diamond in the bottom-left corner", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c51_07.png", "caption": "a yellow round disk in the bottom-right corner", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c33_03.png", "caption": "an image of a vivid green round disk near the upper right", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c05_06.png", "caption": "a bright red square block at top-right", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c20_03.png", "caption": "a deep blue square in the top-left corner", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c83_03.png", "caption": "there is a cyan round disk near the lower right", "class_id": 83, "color": "cyan", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c85_01.png", "caption": "there is a teal square block near the upper right", "class_id": 85, "color": "cyan", "shape": "square", "region": "top-right"}
+{"image": "images/train/c75_02.png", "caption": "an image of a violet triangle in the bottom-right corner", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c78_09.png", "caption": "a vivid purple rhombus near the lower left", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c94_03.png", "caption": "an image of a teal rhombus near the lower left", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c61_01.png", "caption": "a yellow rhombus in the top-right corner", "class_id": 61, "color": "gold", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c09_02.png", "caption": "a crimson three-sided shape near the upper right", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c14_04.png", "caption": "an image of a bright red diamond in the bottom-left corner", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c38_00.png", "caption": "a green square near the lower left", "class_id": 38, "color": "green", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c09_06.png", "caption": "an image of a red triangle in the top-right corner", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c36_08.png", "caption": "there is a emerald square block at top-left", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c88_09.png", "caption": "at top-left sits a teal triangle", "class_id": 88, "color": "cyan", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c76_05.png", "caption": "an image of a purple rhombus at top-left", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c60_06.png", "caption": "an image of a golden rhombus in the top-left corner", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c75_03.png", "caption": "an image of a vivid purple triangular form near the lower right", "class_id": 75, "color": "purple", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c87_05.png", "caption": "near the lower right sits a aqua square block", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c52_08.png", "caption": "a golden square block near the upper left", "class_id": 52, "color": "gold", "shape": "square", "region": "top-left"}
+{"image": "images/train/c66_08.png", "caption": "an image of a violet circle near the lower left", "class_id": 66, "color": "purple", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c08_07.png", "caption": "an image of a red three-sided shape in the top-left corner", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c24_01.png", "caption": "in the top-left corner sits a cobalt three-sided shape", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c40_02.png", "caption": "there is a green triangle near the upper left", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c12_06.png", "caption": "there is a bright red diamond at top-left", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c53_02.png", "caption": "there is a yellow square at top-right", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c35_06.png", "caption": "an image of a green circular shape near the lower right", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c91_06.png", "caption": "a aqua triangle in the bottom-right corner", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c00_05.png", "caption": "a red circle near the upper left", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c80_06.png", "caption": "in the top-left corner sits a cyan circular shape", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c58_05.png", "caption": "a golden three-sided shape at bottom-left", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c45_00.png", "caption": "there is a green rhombus near the upper right", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c62_09.png", "caption": "there is a golden tilted diamond at bottom-left", "class_id": 62, "color": "gold", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c68_07.png", "caption": "at top-left sits a vivid purple square", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c44_04.png", "caption": "near the upper left sits a vivid green tilted diamond", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c63_08.png", "caption": "a gold tilted diamond at bottom-right", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c54_00.png", "caption": "at bottom-left sits a yellow square block", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c72_00.png", "caption": "there is a vivid purple triangle in the top-left corner", "class_id": 72, "color": "purple", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c44_06.png", "caption": "a emerald tilted diamond at top-left", "class_id": 44, "color": "green", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c48_09.png", "caption": "there is a golden circle at top-left", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c40_00.png", "caption": "there is a vivid green triangle near the upper left", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c91_05.png", "caption": "there is a aqua three-sided shape in the bottom-right corner", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c07_06.png", "caption": "there is a bright red square block at bottom-right", "class_id": 7, "color": "red", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c78_01.png", "caption": "an image of a vivid purple tilted diamond at bottom-left", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c14_08.png", "caption": "a red diamond in the bottom-left corner", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c50_08.png", "caption": "an image of a gold circular shape in the bottom-left corner", "class_id": 50, "color": "gold", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c05_07.png", "caption": "a red square block near the upper right", "class_id": 5, "color": "red", "shape": "square", "region": "top-right"}
+{"image": "images/train/c34_00.png", "caption": "a vivid green circle in the bottom-left corner", "class_id": 34, "color": "green", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c16_08.png", "caption": "an image of a deep blue circle at top-left", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c02_02.png", "caption": "there is a crimson round disk in the bottom-left corner", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c45_01.png", "caption": "at top-right sits a green rhombus", "class_id": 45, "color": "green", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c74_02.png", "caption": "near the lower left sits a purple three-sided shape", "class_id": 74, "color": "purple", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c65_08.png", "caption": "near the upper right sits a purple round disk", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c78_05.png", "caption": "near the lower left sits a purple rhombus", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c19_05.png", "caption": "a cobalt circular shape near the lower right", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c84_01.png", "caption": "in the top-left corner sits a cyan box", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c08_04.png", "caption": "an image of a crimson triangle near the upper left", "class_id": 8, "color": "red", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c12_03.png", "caption": "near the upper left sits a bright red diamond", "class_id": 12, "color": "red", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c73_05.png", "caption": "an image of a violet triangular form at top-right", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c51_09.png", "caption": "an image of a golden circular shape in the bottom-right corner", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c92_05.png", "caption": "in the top-left corner sits a aqua rhombus", "class_id": 92, "color": "cyan", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c70_05.png", "caption": "an image of a violet square in the bottom-left corner", "class_id": 70, "color": "purple", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c63_04.png", "caption": "an image of a gold tilted diamond at bottom-right", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c16_02.png", "caption": "at top-left sits a blue circle", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c60_03.png", "caption": "near the upper left sits a yellow diamond", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c02_01.png", "caption": "a red round disk at bottom-left", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c15_06.png", "caption": "an image of a bright red rhombus at bottom-right", "class_id": 15, "color": "red", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c60_00.png", "caption": "there is a gold diamond near the upper left", "class_id": 60, "color": "gold", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c51_04.png", "caption": "there is a gold circular shape at bottom-right", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c33_07.png", "caption": "in the top-right corner sits a vivid green circle", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c43_09.png", "caption": "an image of a vivid green triangle in the bottom-right corner", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c57_00.png", "caption": "in the top-right corner sits a yellow triangle", "class_id": 57, "color": "gold", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c39_08.png", "caption": "a emerald square block near the lower right", "class_id": 39, "color": "green", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c43_07.png", "caption": "at bottom-right sits a emerald triangular form", "class_id": 43, "color": "green", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c09_09.png", "caption": "an image of a bright red triangular form near the upper right", "class_id": 9, "color": "red", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c42_00.png", "caption": "near the lower left sits a emerald three-sided shape", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c79_06.png", "caption": "a vivid purple diamond in the bottom-right corner", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c27_02.png", "caption": "at bottom-right sits a deep blue triangular form", "class_id": 27, "color": "blue", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c19_01.png", "caption": "there is a deep blue circular shape at bottom-right", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c82_01.png", "caption": "near the lower left sits a cyan round disk", "class_id": 82, "color": "cyan", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c65_09.png", "caption": "an image of a purple round disk near the upper right", "class_id": 65, "color": "purple", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c93_06.png", "caption": "an image of a cyan diamond near the upper right", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c14_05.png", "caption": "an image of a red diamond at bottom-left", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c21_03.png", "caption": "an image of a deep blue box near the upper right", "class_id": 21, "color": "blue", "shape": "square", "region": "top-right"}
+{"image": "images/train/c84_04.png", "caption": "a teal box near the upper left", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c14_01.png", "caption": "an image of a red diamond in the bottom-left corner", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c63_03.png", "caption": "an image of a golden diamond in the bottom-right corner", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c55_05.png", "caption": "near the lower right sits a yellow square block", "class_id": 55, "color": "gold", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c46_02.png", "caption": "there is a vivid green rhombus in the bottom-left corner", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c00_01.png", "caption": "there is a crimson round disk near the upper left", "class_id": 0, "color": "red", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c73_00.png", "caption": "near the upper right sits a violet triangular form", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c87_06.png", "caption": "at bottom-right sits a cyan box", "class_id": 87, "color": "cyan", "shape": "square", "region": "bottom-right"}
+{"image": "images/train/c11_06.png", "caption": "there is a red three-sided shape at bottom-right", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c68_08.png", "caption": "near the upper left sits a violet box", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c42_04.png", "caption": "in the bottom-left corner sits a vivid green triangular form", "class_id": 42, "color": "green", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c17_06.png", "caption": "near the upper right sits a cobalt round disk", "class_id": 17, "color": "blue", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c53_07.png", "caption": "there is a yellow square at top-right", "class_id": 53, "color": "gold", "shape": "square", "region": "top-right"}
+{"image": "images/train/c51_01.png", "caption": "at bottom-right sits a gold circular shape", "class_id": 51, "color": "gold", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c79_05.png", "caption": "a violet tilted diamond in the bottom-right corner", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c78_04.png", "caption": "there is a vivid purple rhombus near the lower left", "class_id": 78, "color": "purple", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c63_00.png", "caption": "there is a yellow diamond near the lower right", "class_id": 63, "color": "gold", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c76_02.png", "caption": "a vivid purple diamond at top-left", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c76_01.png", "caption": "an image of a violet diamond at top-left", "class_id": 76, "color": "purple", "shape": "diamond", "region": "top-left"}
+{"image": "images/train/c64_04.png", "caption": "there is a purple circular shape near the upper left", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c84_02.png", "caption": "in the top-left corner sits a cyan square", "class_id": 84, "color": "cyan", "shape": "square", "region": "top-left"}
+{"image": "images/train/c04_05.png", "caption": "an image of a red square at top-left", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c20_01.png", "caption": "a deep blue square block in the top-left corner", "class_id": 20, "color": "blue", "shape": "square", "region": "top-left"}
+{"image": "images/train/c56_07.png", "caption": "a golden three-sided shape in the top-left corner", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c94_07.png", "caption": "there is a cyan diamond at bottom-left", "class_id": 94, "color": "cyan", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c67_08.png", "caption": "there is a violet circle near the lower right", "class_id": 67, "color": "purple", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c06_03.png", "caption": "a crimson box at bottom-left", "class_id": 6, "color": "red", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c59_00.png", "caption": "there is a golden triangular form in the bottom-right corner", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c24_00.png", "caption": "at top-left sits a deep blue three-sided shape", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c02_08.png", "caption": "a crimson circular shape at bottom-left", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c59_02.png", "caption": "at bottom-right sits a gold triangular form", "class_id": 59, "color": "gold", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c31_00.png", "caption": "a cobalt tilted diamond near the lower right", "class_id": 31, "color": "blue", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c19_03.png", "caption": "there is a blue round disk at bottom-right", "class_id": 19, "color": "blue", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c91_08.png", "caption": "near the lower right sits a teal three-sided shape", "class_id": 91, "color": "cyan", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c68_09.png", "caption": "there is a purple square block in the top-left corner", "class_id": 68, "color": "purple", "shape": "square", "region": "top-left"}
+{"image": "images/train/c02_06.png", "caption": "a red round disk at bottom-left", "class_id": 2, "color": "red", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c36_07.png", "caption": "there is a emerald box in the top-left corner", "class_id": 36, "color": "green", "shape": "square", "region": "top-left"}
+{"image": "images/train/c64_08.png", "caption": "in the top-left corner sits a violet round disk", "class_id": 64, "color": "purple", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c93_01.png", "caption": "an image of a aqua tilted diamond near the upper right", "class_id": 93, "color": "cyan", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c18_02.png", "caption": "there is a blue circle in the bottom-left corner", "class_id": 18, "color": "blue", "shape": "circle", "region": "bottom-left"}
+{"image": "images/train/c16_05.png", "caption": "in the top-left corner sits a cobalt circular shape", "class_id": 16, "color": "blue", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c24_08.png", "caption": "a blue triangular form in the top-left corner", "class_id": 24, "color": "blue", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c79_04.png", "caption": "an image of a purple tilted diamond at bottom-right", "class_id": 79, "color": "purple", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c80_00.png", "caption": "a teal circular shape near the upper left", "class_id": 80, "color": "cyan", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c46_06.png", "caption": "a vivid green tilted diamond in the bottom-left corner", "class_id": 46, "color": "green", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c35_03.png", "caption": "an image of a emerald circle in the bottom-right corner", "class_id": 35, "color": "green", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c58_07.png", "caption": "a yellow three-sided shape in the bottom-left corner", "class_id": 58, "color": "gold", "shape": "triangle", "region": "bottom-left"}
+{"image": "images/train/c47_03.png", "caption": "a emerald rhombus in the bottom-right corner", "class_id": 47, "color": "green", "shape": "diamond", "region": "bottom-right"}
+{"image": "images/train/c33_09.png", "caption": "an image of a emerald round disk in the top-right corner", "class_id": 33, "color": "green", "shape": "circle", "region": "top-right"}
+{"image": "images/train/c40_01.png", "caption": "in the top-left corner sits a vivid green triangular form", "class_id": 40, "color": "green", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c03_04.png", "caption": "an image of a crimson round disk at bottom-right", "class_id": 3, "color": "red", "shape": "circle", "region": "bottom-right"}
+{"image": "images/train/c54_09.png", "caption": "there is a gold box near the lower left", "class_id": 54, "color": "gold", "shape": "square", "region": "bottom-left"}
+{"image": "images/train/c56_08.png", "caption": "there is a gold three-sided shape in the top-left corner", "class_id": 56, "color": "gold", "shape": "triangle", "region": "top-left"}
+{"image": "images/train/c11_09.png", "caption": "an image of a red triangular form in the bottom-right corner", "class_id": 11, "color": "red", "shape": "triangle", "region": "bottom-right"}
+{"image": "images/train/c73_01.png", "caption": "there is a violet triangular form at top-right", "class_id": 73, "color": "purple", "shape": "triangle", "region": "top-right"}
+{"image": "images/train/c14_09.png", "caption": "there is a bright red diamond at bottom-left", "class_id": 14, "color": "red", "shape": "diamond", "region": "bottom-left"}
+{"image": "images/train/c48_00.png", "caption": "an image of a golden circle near the upper left", "class_id": 48, "color": "gold", "shape": "circle", "region": "top-left"}
+{"image": "images/train/c04_02.png", "caption": "in the top-left corner sits a bright red box", "class_id": 4, "color": "red", "shape": "square", "region": "top-left"}
+{"image": "images/train/c77_08.png", "caption": "a purple rhombus in the top-right corner", "class_id": 77, "color": "purple", "shape": "diamond", "region": "top-right"}
+{"image": "images/train/c10_05.png", "caption": "there is a crimson three-sided shape at bottom-left", "class_id": 10, "color": "red", "shape": "triangle", "region": "bottom-left"}

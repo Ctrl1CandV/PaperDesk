@@ -47,10 +47,10 @@ test.beforeEach(async ({ page }) => {
   });
 });
 
-test('the refreshed library exposes 18 readings in seven surveys and eleven papers', async ({ page }) => {
+test('the refreshed library exposes 19 readings in seven surveys and twelve papers', async ({ page }) => {
   expect(archived).toHaveLength(6);
   await page.goto('/library');
-  await expect(page.locator('.guide-entry')).toHaveCount(18);
+  await expect(page.locator('.guide-entry')).toHaveCount(19);
   // The full shelf needs no count; a filter states what it left.
   await expect(page.locator('.library-result-count')).toHaveText('');
   for (const id of archived) await expect(page.locator(`#choose-${id}`)).toHaveCount(0);
@@ -59,7 +59,7 @@ test('the refreshed library exposes 18 readings in seven surveys and eleven pape
   await expect(page.locator('.guide-entry')).toHaveCount(7);
   await expect(page.locator('.library-result-count')).toHaveText('7 篇文章');
   await page.locator('#library-type-paper').click();
-  await expect(page.locator('.guide-entry')).toHaveCount(11);
+  await expect(page.locator('.guide-entry')).toHaveCount(12);
 
   const state = await page.evaluate(async () => (await import('/src/records/store.ts')).personalStore.exportBackup());
   expect(state.guideStates).toEqual([]);

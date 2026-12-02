@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "image_size": 32,
+  "num_classes": 96,
+  "train_pairs": 960,
+  "test_pairs": 192,
+  "colors": [
+    "red",
+    "blue",
+    "green",
+    "gold",
+    "purple",
+    "cyan"
+  ],
+  "shapes": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+  ],
+  "regions": [
+    "top-left",
+    "top-right",
+    "bottom-left",
+    "bottom-right"
+  ]
+}

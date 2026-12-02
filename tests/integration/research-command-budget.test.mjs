@@ -44,9 +44,9 @@ const snapshotIn = (provider, body) => {
   return JSON.parse(message.content.slice(message.content.lastIndexOf('\n{') + 1));
 };
 
-test('default-budget research commands retain the eighteen-guide catalog and complete read/write/final rounds through both actual adapters', async t => {
+test('default-budget research commands retain the active guide catalog and complete read/write/final rounds through both actual adapters', async t => {
   const content = await fixture(t), library = content.libraryOverview();
-  assert.equal(library.length, 18);
+  assert.equal(library.length, 19);
   const guide = content.get('llm-survey', content.catalog.currentRevisions['llm-survey']), active = guide.units.find(unit => unit.id === 'architecture');
   const record = topic(content), snapshot = await createResearchSnapshot(record);
   const materials = await createResearchMaterials(record.id, [{ id: randomUUID(), recordRevision: 1, guideId: guide.metadata.id, revision: guide.metadata.revision, unitId: active.id, text: 'SYNTHETIC 本轮明确选中的笔记。保留完整问题与条件。', status: 'open', updatedAt: '2026-11-06T00:00:00.000Z' }], []);

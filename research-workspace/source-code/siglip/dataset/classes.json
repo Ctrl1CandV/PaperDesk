@@ -1,0 +1,674 @@
+[
+  {
+    "class_id": 0,
+    "color": "red",
+    "shape": "circle",
+    "region": "top-left",
+    "prompt": "a photo of a red circle in the top-left corner"
+  },
+  {
+    "class_id": 1,
+    "color": "red",
+    "shape": "circle",
+    "region": "top-right",
+    "prompt": "a photo of a red circle in the top-right corner"
+  },
+  {
+    "class_id": 2,
+    "color": "red",
+    "shape": "circle",
+    "region": "bottom-left",
+    "prompt": "a photo of a red circle in the bottom-left corner"
+  },
+  {
+    "class_id": 3,
+    "color": "red",
+    "shape": "circle",
+    "region": "bottom-right",
+    "prompt": "a photo of a red circle in the bottom-right corner"
+  },
+  {
+    "class_id": 4,
+    "color": "red",
+    "shape": "square",
+    "region": "top-left",
+    "prompt": "a photo of a red square in the top-left corner"
+  },
+  {
+    "class_id": 5,
+    "color": "red",
+    "shape": "square",
+    "region": "top-right",
+    "prompt": "a photo of a red square in the top-right corner"
+  },
+  {
+    "class_id": 6,
+    "color": "red",
+    "shape": "square",
+    "region": "bottom-left",
+    "prompt": "a photo of a red square in the bottom-left corner"
+  },
+  {
+    "class_id": 7,
+    "color": "red",
+    "shape": "square",
+    "region": "bottom-right",
+    "prompt": "a photo of a red square in the bottom-right corner"
+  },
+  {
+    "class_id": 8,
+    "color": "red",
+    "shape": "triangle",
+    "region": "top-left",
+    "prompt": "a photo of a red triangle in the top-left corner"
+  },
+  {
+    "class_id": 9,
+    "color": "red",
+    "shape": "triangle",
+    "region": "top-right",
+    "prompt": "a photo of a red triangle in the top-right corner"
+  },
+  {
+    "class_id": 10,
+    "color": "red",
+    "shape": "triangle",
+    "region": "bottom-left",
+    "prompt": "a photo of a red triangle in the bottom-left corner"
+  },
+  {
+    "class_id": 11,
+    "color": "red",
+    "shape": "triangle",
+    "region": "bottom-right",
+    "prompt": "a photo of a red triangle in the bottom-right corner"
+  },
+  {
+    "class_id": 12,
+    "color": "red",
+    "shape": "diamond",
+    "region": "top-left",
+    "prompt": "a photo of a red diamond in the top-left corner"
+  },
+  {
+    "class_id": 13,
+    "color": "red",
+    "shape": "diamond",
+    "region": "top-right",
+    "prompt": "a photo of a red diamond in the top-right corner"
+  },
+  {
+    "class_id": 14,
+    "color": "red",
+    "shape": "diamond",
+    "region": "bottom-left",
+    "prompt": "a photo of a red diamond in the bottom-left corner"
+  },
+  {
+    "class_id": 15,
+    "color": "red",
+    "shape": "diamond",
+    "region": "bottom-right",
+    "prompt": "a photo of a red diamond in the bottom-right corner"
+  },
+  {
+    "class_id": 16,
+    "color": "blue",
+    "shape": "circle",
+    "region": "top-left",
+    "prompt": "a photo of a blue circle in the top-left corner"
+  },
+  {
+    "class_id": 17,
+    "color": "blue",
+    "shape": "circle",
+    "region": "top-right",
+    "prompt": "a photo of a blue circle in the top-right corner"
+  },
+  {
+    "class_id": 18,
+    "color": "blue",
+    "shape": "circle",
+    "region": "bottom-left",
+    "prompt": "a photo of a blue circle in the bottom-left corner"
+  },
+  {
+    "class_id": 19,
+    "color": "blue",
+    "shape": "circle",
+    "region": "bottom-right",
+    "prompt": "a photo of a blue circle in the bottom-right corner"
+  },
+  {
+    "class_id": 20,
+    "color": "blue",
+    "shape": "square",
+    "region": "top-left",
+    "prompt": "a photo of a blue square in the top-left corner"
+  },
+  {
+    "class_id": 21,
+    "color": "blue",
+    "shape": "square",
+    "region": "top-right",
+    "prompt": "a photo of a blue square in the top-right corner"
+  },
+  {
+    "class_id": 22,
+    "color": "blue",
+    "shape": "square",
+    "region": "bottom-left",
+    "prompt": "a photo of a blue square in the bottom-left corner"
+  },
+  {
+    "class_id": 23,
+    "color": "blue",
+    "shape": "square",
+    "region": "bottom-right",
+    "prompt": "a photo of a blue square in the bottom-right corner"
+  },
+  {
+    "class_id": 24,
+    "color": "blue",
+    "shape": "triangle",
+    "region": "top-left",
+    "prompt": "a photo of a blue triangle in the top-left corner"
+  },
+  {
+    "class_id": 25,
+    "color": "blue",
+    "shape": "triangle",
+    "region": "top-right",
+    "prompt": "a photo of a blue triangle in the top-right corner"
+  },
+  {
+    "class_id": 26,
+    "color": "blue",
+    "shape": "triangle",
+    "region": "bottom-left",
+    "prompt": "a photo of a blue triangle in the bottom-left corner"
+  },
+  {
+    "class_id": 27,
+    "color": "blue",
+    "shape": "triangle",
+    "region": "bottom-right",
+    "prompt": "a photo of a blue triangle in the bottom-right corner"
+  },
+  {
+    "class_id": 28,
+    "color": "blue",
+    "shape": "diamond",
+    "region": "top-left",
+    "prompt": "a photo of a blue diamond in the top-left corner"
+  },
+  {
+    "class_id": 29,
+    "color": "blue",
+    "shape": "diamond",
+    "region": "top-right",
+    "prompt": "a photo of a blue diamond in the top-right corner"
+  },
+  {
+    "class_id": 30,
+    "color": "blue",
+    "shape": "diamond",
+    "region": "bottom-left",
+    "prompt": "a photo of a blue diamond in the bottom-left corner"
+  },
+  {
+    "class_id": 31,
+    "color": "blue",
+    "shape": "diamond",
+    "region": "bottom-right",
+    "prompt": "a photo of a blue diamond in the bottom-right corner"
+  },
+  {
+    "class_id": 32,
+    "color": "green",
+    "shape": "circle",
+    "region": "top-left",
+    "prompt": "a photo of a green circle in the top-left corner"
+  },
+  {
+    "class_id": 33,
+    "color": "green",
+    "shape": "circle",
+    "region": "top-right",
+    "prompt": "a photo of a green circle in the top-right corner"
+  },
+  {
+    "class_id": 34,
+    "color": "green",
+    "shape": "circle",
+    "region": "bottom-left",
+    "prompt": "a photo of a green circle in the bottom-left corner"
+  },
+  {
+    "class_id": 35,
+    "color": "green",
+    "shape": "circle",
+    "region": "bottom-right",
+    "prompt": "a photo of a green circle in the bottom-right corner"
+  },
+  {
+    "class_id": 36,
+    "color": "green",
+    "shape": "square",
+    "region": "top-left",
+    "prompt": "a photo of a green square in the top-left corner"
+  },
+  {
+    "class_id": 37,
+    "color": "green",
+    "shape": "square",
+    "region": "top-right",
+    "prompt": "a photo of a green square in the top-right corner"
+  },
+  {
+    "class_id": 38,
+    "color": "green",
+    "shape": "square",
+    "region": "bottom-left",
+    "prompt": "a photo of a green square in the bottom-left corner"
+  },
+  {
+    "class_id": 39,
+    "color": "green",
+    "shape": "square",
+    "region": "bottom-right",
+    "prompt": "a photo of a green square in the bottom-right corner"
+  },
+  {
+    "class_id": 40,
+    "color": "green",
+    "shape": "triangle",
+    "region": "top-left",
+    "prompt": "a photo of a green triangle in the top-left corner"
+  },
+  {
+    "class_id": 41,
+    "color": "green",
+    "shape": "triangle",
+    "region": "top-right",
+    "prompt": "a photo of a green triangle in the top-right corner"
+  },
+  {
+    "class_id": 42,
+    "color": "green",
+    "shape": "triangle",
+    "region": "bottom-left",
+    "prompt": "a photo of a green triangle in the bottom-left corner"
+  },
+  {
+    "class_id": 43,
+    "color": "green",
+    "shape": "triangle",
+    "region": "bottom-right",
+    "prompt": "a photo of a green triangle in the bottom-right corner"
+  },
+  {
+    "class_id": 44,
+    "color": "green",
+    "shape": "diamond",
+    "region": "top-left",
+    "prompt": "a photo of a green diamond in the top-left corner"
+  },
+  {
+    "class_id": 45,
+    "color": "green",
+    "shape": "diamond",
+    "region": "top-right",
+    "prompt": "a photo of a green diamond in the top-right corner"
+  },
+  {
+    "class_id": 46,
+    "color": "green",
+    "shape": "diamond",
+    "region": "bottom-left",
+    "prompt": "a photo of a green diamond in the bottom-left corner"
+  },
+  {
+    "class_id": 47,
+    "color": "green",
+    "shape": "diamond",
+    "region": "bottom-right",
+    "prompt": "a photo of a green diamond in the bottom-right corner"
+  },
+  {
+    "class_id": 48,
+    "color": "gold",
+    "shape": "circle",
+    "region": "top-left",
+    "prompt": "a photo of a gold circle in the top-left corner"
+  },
+  {
+    "class_id": 49,
+    "color": "gold",
+    "shape": "circle",
+    "region": "top-right",
+    "prompt": "a photo of a gold circle in the top-right corner"
+  },
+  {
+    "class_id": 50,
+    "color": "gold",
+    "shape": "circle",
+    "region": "bottom-left",
+    "prompt": "a photo of a gold circle in the bottom-left corner"
+  },
+  {
+    "class_id": 51,
+    "color": "gold",
+    "shape": "circle",
+    "region": "bottom-right",
+    "prompt": "a photo of a gold circle in the bottom-right corner"
+  },
+  {
+    "class_id": 52,
+    "color": "gold",
+    "shape": "square",
+    "region": "top-left",
+    "prompt": "a photo of a gold square in the top-left corner"
+  },
+  {
+    "class_id": 53,
+    "color": "gold",
+    "shape": "square",
+    "region": "top-right",
+    "prompt": "a photo of a gold square in the top-right corner"
+  },
+  {
+    "class_id": 54,
+    "color": "gold",
+    "shape": "square",
+    "region": "bottom-left",
+    "prompt": "a photo of a gold square in the bottom-left corner"
+  },
+  {
+    "class_id": 55,
+    "color": "gold",
+    "shape": "square",
+    "region": "bottom-right",
+    "prompt": "a photo of a gold square in the bottom-right corner"
+  },
+  {
+    "class_id": 56,
+    "color": "gold",
+    "shape": "triangle",
+    "region": "top-left",
+    "prompt": "a photo of a gold triangle in the top-left corner"
+  },
+  {
+    "class_id": 57,
+    "color": "gold",
+    "shape": "triangle",
+    "region": "top-right",
+    "prompt": "a photo of a gold triangle in the top-right corner"
+  },
+  {
+    "class_id": 58,
+    "color": "gold",
+    "shape": "triangle",
+    "region": "bottom-left",
+    "prompt": "a photo of a gold triangle in the bottom-left corner"
+  },
+  {
+    "class_id": 59,
+    "color": "gold",
+    "shape": "triangle",
+    "region": "bottom-right",
+    "prompt": "a photo of a gold triangle in the bottom-right corner"
+  },
+  {
+    "class_id": 60,
+    "color": "gold",
+    "shape": "diamond",
+    "region": "top-left",
+    "prompt": "a photo of a gold diamond in the top-left corner"
+  },
+  {
+    "class_id": 61,
+    "color": "gold",
+    "shape": "diamond",
+    "region": "top-right",
+    "prompt": "a photo of a gold diamond in the top-right corner"
+  },
+  {
+    "class_id": 62,
+    "color": "gold",
+    "shape": "diamond",
+    "region": "bottom-left",
+    "prompt": "a photo of a gold diamond in the bottom-left corner"
+  },
+  {
+    "class_id": 63,
+    "color": "gold",
+    "shape": "diamond",
+    "region": "bottom-right",
+    "prompt": "a photo of a gold diamond in the bottom-right corner"
+  },
+  {
+    "class_id": 64,
+    "color": "purple",
+    "shape": "circle",
+    "region": "top-left",
+    "prompt": "a photo of a purple circle in the top-left corner"
+  },
+  {
+    "class_id": 65,
+    "color": "purple",
+    "shape": "circle",
+    "region": "top-right",
+    "prompt": "a photo of a purple circle in the top-right corner"
+  },
+  {
+    "class_id": 66,
+    "color": "purple",
+    "shape": "circle",
+    "region": "bottom-left",
+    "prompt": "a photo of a purple circle in the bottom-left corner"
+  },
+  {
+    "class_id": 67,
+    "color": "purple",
+    "shape": "circle",
+    "region": "bottom-right",
+    "prompt": "a photo of a purple circle in the bottom-right corner"
+  },
+  {
+    "class_id": 68,
+    "color": "purple",
+    "shape": "square",
+    "region": "top-left",
+    "prompt": "a photo of a purple square in the top-left corner"
+  },
+  {
+    "class_id": 69,
+    "color": "purple",
+    "shape": "square",
+    "region": "top-right",
+    "prompt": "a photo of a purple square in the top-right corner"
+  },
+  {
+    "class_id": 70,
+    "color": "purple",
+    "shape": "square",
+    "region": "bottom-left",
+    "prompt": "a photo of a purple square in the bottom-left corner"
+  },
+  {
+    "class_id": 71,
+    "color": "purple",
+    "shape": "square",
+    "region": "bottom-right",
+    "prompt": "a photo of a purple square in the bottom-right corner"
+  },
+  {
+    "class_id": 72,
+    "color": "purple",
+    "shape": "triangle",
+    "region": "top-left",
+    "prompt": "a photo of a purple triangle in the top-left corner"
+  },
+  {
+    "class_id": 73,
+    "color": "purple",
+    "shape": "triangle",
+    "region": "top-right",
+    "prompt": "a photo of a purple triangle in the top-right corner"
+  },
+  {
+    "class_id": 74,
+    "color": "purple",
+    "shape": "triangle",
+    "region": "bottom-left",
+    "prompt": "a photo of a purple triangle in the bottom-left corner"
+  },
+  {
+    "class_id": 75,
+    "color": "purple",
+    "shape": "triangle",
+    "region": "bottom-right",
+    "prompt": "a photo of a purple triangle in the bottom-right corner"
+  },
+  {
+    "class_id": 76,
+    "color": "purple",
+    "shape": "diamond",
+    "region": "top-left",
+    "prompt": "a photo of a purple diamond in the top-left corner"
+  },
+  {
+    "class_id": 77,
+    "color": "purple",
+    "shape": "diamond",
+    "region": "top-right",
+    "prompt": "a photo of a purple diamond in the top-right corner"
+  },
+  {
+    "class_id": 78,
+    "color": "purple",
+    "shape": "diamond",
+    "region": "bottom-left",
+    "prompt": "a photo of a purple diamond in the bottom-left corner"
+  },
+  {
+    "class_id": 79,
+    "color": "purple",
+    "shape": "diamond",
+    "region": "bottom-right",
+    "prompt": "a photo of a purple diamond in the bottom-right corner"
+  },
+  {
+    "class_id": 80,
+    "color": "cyan",
+    "shape": "circle",
+    "region": "top-left",
+    "prompt": "a photo of a cyan circle in the top-left corner"
+  },
+  {
+    "class_id": 81,
+    "color": "cyan",
+    "shape": "circle",
+    "region": "top-right",
+    "prompt": "a photo of a cyan circle in the top-right corner"
+  },
+  {
+    "class_id": 82,
+    "color": "cyan",
+    "shape": "circle",
+    "region": "bottom-left",
+    "prompt": "a photo of a cyan circle in the bottom-left corner"
+  },
+  {
+    "class_id": 83,
+    "color": "cyan",
+    "shape": "circle",
+    "region": "bottom-right",
+    "prompt": "a photo of a cyan circle in the bottom-right corner"
+  },
+  {
+    "class_id": 84,
+    "color": "cyan",
+    "shape": "square",
+    "region": "top-left",
+    "prompt": "a photo of a cyan square in the top-left corner"
+  },
+  {
+    "class_id": 85,
+    "color": "cyan",
+    "shape": "square",
+    "region": "top-right",
+    "prompt": "a photo of a cyan square in the top-right corner"
+  },
+  {
+    "class_id": 86,
+    "color": "cyan",
+    "shape": "square",
+    "region": "bottom-left",
+    "prompt": "a photo of a cyan square in the bottom-left corner"
+  },
+  {
+    "class_id": 87,
+    "color": "cyan",
+    "shape": "square",
+    "region": "bottom-right",
+    "prompt": "a photo of a cyan square in the bottom-right corner"
+  },
+  {
+    "class_id": 88,
+    "color": "cyan",
+    "shape": "triangle",
+    "region": "top-left",
+    "prompt": "a photo of a cyan triangle in the top-left corner"
+  },
+  {
+    "class_id": 89,
+    "color": "cyan",
+    "shape": "triangle",
+    "region": "top-right",
+    "prompt": "a photo of a cyan triangle in the top-right corner"
+  },
+  {
+    "class_id": 90,
+    "color": "cyan",
+    "shape": "triangle",
+    "region": "bottom-left",
+    "prompt": "a photo of a cyan triangle in the bottom-left corner"
+  },
+  {
+    "class_id": 91,
+    "color": "cyan",
+    "shape": "triangle",
+    "region": "bottom-right",
+    "prompt": "a photo of a cyan triangle in the bottom-right corner"
+  },
+  {
+    "class_id": 92,
+    "color": "cyan",
+    "shape": "diamond",
+    "region": "top-left",
+    "prompt": "a photo of a cyan diamond in the top-left corner"
+  },
+  {
+    "class_id": 93,
+    "color": "cyan",
+    "shape": "diamond",
+    "region": "top-right",
+    "prompt": "a photo of a cyan diamond in the top-right corner"
+  },
+  {
+    "class_id": 94,
+    "color": "cyan",
+    "shape": "diamond",
+    "region": "bottom-left",
+    "prompt": "a photo of a cyan diamond in the bottom-left corner"
+  },
+  {
+    "class_id": 95,
+    "color": "cyan",
+    "shape": "diamond",
+    "region": "bottom-right",
+    "prompt": "a photo of a cyan diamond in the bottom-right corner"
+  }
+]

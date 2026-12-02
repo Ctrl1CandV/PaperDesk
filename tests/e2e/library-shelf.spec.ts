@@ -4,7 +4,7 @@ import { test, expect } from '@playwright/test';
 test('the shelf is one list, and a category word finds its reading collection', async ({ page }) => {
   await page.goto('/library');
   await expect(page.locator('.guide-list')).toHaveCount(1);
-  await expect(page.locator('.guide-entry')).toHaveCount(18);
+  await expect(page.locator('.guide-entry')).toHaveCount(19);
   await expect(page.locator('.shelf-collection, .shelf-progress, .library-explore-link')).toHaveCount(0);
   await expect(page.locator('.library-heading').getByRole('link')).toHaveCount(0);
 

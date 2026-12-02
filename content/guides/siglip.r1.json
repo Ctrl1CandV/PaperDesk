@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 2,
+  "id": "siglip",
+  "paperId": "arxiv:2303.15343",
+  "paperTitle": "Sigmoid Loss for Language Image Pre-Training",
+  "language": "zh-Hans",
+  "type": "method",
+  "mode": "deep",
+  "source": {
+    "id": "arxiv:2303.15343",
+    "version": "v4",
+    "url": "https://arxiv.org/pdf/2303.15343v4"
+  },
+  "related": [
+    {
+      "guideId": "transformer",
+      "relation": "editorial-reading-order"
+    }
+  ],
+  "orientation": {
+    "shortTitle": "SigLIP：逐对 Sigmoid 图文对比预训练",
+    "topics": [
+      {
+        "id": "vision-language-pretraining",
+        "label": "视觉语言预训练",
+        "aliases": [
+          "Vision-Language Pre-Training",
+          "图文对比学习",
+          "双塔对齐",
+          "零样本迁移"
+        ]
+      },
+      {
+        "id": "pairwise-sigmoid-loss",
+        "label": "逐对 Sigmoid 损失与分布式分块",
+        "aliases": [
+          "Sigmoid Loss",
+          "先验偏置",
+          "分块环状交换",
+          "批量缩放"
+        ]
+      }
+    ],
+    "prerequisites": [
+      "了解向量内积、余弦相似度以及二分类逻辑回归（sigmoid）与多分类 softmax 的基本区别。",
+      "知道 Transformer 与 ViT 会把序列或图像块编码成定长向量；无需预先熟悉分布式多卡编程。"
+    ],
+    "boundaries": [
+      "主线与关键附录覆盖，未逐篇复算外部对比模型（如 EVA-CLIP、CLIPA-v2）及全部 36 小语种细表。",
+      "文中的 M-4 微批次推演与本地 32×32 合成几何图文实验均为教学验证材料，不代表复现论文的 WebLI / LiT 基准结果。",
+      "表 3 的公开模型对比包含训练数据量与分辨率微调差异，单变量损失对比应以图 2 与表 5 为准。"
+    ],
+    "bibliography": {
+      "authors": [
+        "Xiaohua Zhai",
+        "Basil Mustafa",
+        "Alexander Kolesnikov",
+        "Lucas Beyer"
+      ],
+      "year": 2023,
+      "venue": "arXiv v4",
+      "publicationKind": "preprint",
+      "url": "https://arxiv.org/abs/2303.15343v4",
+      "preprintYear": 2023
+    },
+    "summary": "SigLIP 把视觉语言对比预训练从 CLIP 式的“整行整列 softmax 概率竞赛”改写为“每一对图文独立的二分类 sigmoid 逻辑损失”。配合初始值为 -10 的可学习偏置对齐悬殊的正负样本先验，以及无须全局 all-gather 的环状分块计算，它既能在 4 张 TPU-v4 芯片上两天训出 84.5% 的 ImageNet 零样本模型，又通过直达 100 万批量的系统实验证明 32k 批量已接近性能饱和。",
+    "value": "读懂这篇论文，能同时打通损失函数、多卡显存通信与大规模训练稳定性三层问题：能对着图 1 讲清为什么独立求和可以把单卡峰值矩阵缩小 D² 倍，能用一行导数算清为什么没有 -10 偏置第一步梯度就会失控，还能通过点击“源码实现”在本地合成图文集上亲眼验证这些机制。",
+    "readingTargets": [
+      {
+        "unitId": "task-and-softmax",
+        "purpose": "写出双塔余弦相似度矩阵与对称 softmax 损失，解释为什么它必须分别沿行和沿列做两次全局归一化。",
+        "concepts": [
+          "双塔编码器",
+          "对称 softmax",
+          "行与列分母耦合"
+        ],
+        "limit": "公式定义训练目标，具体分布式开销还取决于实现方式。"
+      },
+      {
+        "unitId": "pairwise-sigmoid",
+        "purpose": "对照 Algorithm 1 写出逐对 sigmoid 损失，用手算例子解释除以 |B| 与初始化偏置 b=-10 的必要性。",
+        "concepts": [
+          "逐对二分类",
+          "先验偏置 b=-10",
+          "表 4 消融"
+        ],
+        "limit": "手算微批次用于看清初始梯度量级，真实收敛值随批量和负例分布变化。"
+      },
+      {
+        "unitId": "chunked-distributed",
+        "purpose": "沿着图 1 的四个步骤复述环状分块计算如何省去 all-gather，并算出单卡相似度显存从 |B|² 到 (|B|/D)² 的缩减倍数。",
+        "concepts": [
+          "分块损失",
+          "环状置换",
+          "二次方显存墙"
+        ],
+        "limit": "省去的是损失层的全局嵌入聚合与大矩阵显存，模型权重梯度同步仍照常进行。"
+      },
+      {
+        "unitId": "batch-scaling",
+        "purpose": "对照图 2 与表 5 说出 Sigmoid 在中小批量的领先规律，以及固定总样本数时超大批量为何在 32k 后饱和甚至下滑。",
+        "concepts": [
+          "批量饱和边界",
+          "100 万批量",
+          "更新步数折损"
+        ],
+        "limit": "32k 够用的结论建立在论文测试的图文对比任务与优化器设置上。"
+      },
+      {
+        "unitId": "small-compute",
+        "purpose": "解释解锁微调预训练图像塔时为什么要关掉该塔的权重衰减（图 4），以及 β2=0.95 如何压住大批量梯度尖峰（图 5）。",
+        "concepts": [
+          "关闭编码器权重衰减",
+          "10-shot 探针",
+          "β2=0.95 稳定训练"
+        ],
+        "limit": "工程配方在 ViT 与 Adafactor/Adam 体系下验证，迁移至异构架构仍需检查。"
+      },
+      {
+        "unitId": "negatives-and-noise",
+        "purpose": "根据图 6 区分随机删负例、留简单负例与留难负例的后果，说明正负比例失衡为何无害以及难负例的作用。",
+        "concepts": [
+          "负样本遮罩",
+          "难负例挖掘",
+          "噪声鲁棒性"
+        ],
+        "limit": "图 6 通过在线全算再遮罩来模拟配比，本身并没有直接省掉前向计算。"
+      },
+      {
+        "unitId": "local-code-lab",
+        "purpose": "在 VS Code 中运行本地双塔源码，核对分块损失数值等价性与无偏置初始化时的首步梯度冲击，并分清合成数据与论文实证。",
+        "concepts": [
+          "合成图文数据集",
+          "分块等价检验",
+          "偏置消融曲线"
+        ],
+        "limit": "960 对干净合成样本不含网页噪声，不能用来推断十亿级真实语料上的最终排名。"
+      }
+    ]
+  },
+  "revision": 1,
+  "title": "SigLIP：用逐对 Sigmoid 损失解耦图文对比预训练",
+  "bodyFile": "siglip.r1.md",
+  "bodySha256": "198afbcb62c316d92b0dc265c3e65c66cfb9cf3beb054df0d9d8906b193cfd81",
+  "units": [
+    {
+      "id": "orientation",
+      "heading": null
+    },
+    {
+      "id": "background",
+      "heading": "背景：CLIP 的全局归一化卡在哪里"
+    },
+    {
+      "id": "task-and-softmax",
+      "heading": "任务定义与对称 Softmax 对照基线"
+    },
+    {
+      "id": "pairwise-sigmoid",
+      "heading": "核心机制（上）：逐对 Sigmoid 损失与先验偏置"
+    },
+    {
+      "id": "chunked-distributed",
+      "heading": "核心机制（下）：图 1 的分块环状实现怎样省掉全局聚合"
+    },
+    {
+      "id": "batch-scaling",
+      "heading": "批量大小研究：从小批量优势到百万批量的饱和边界"
+    },
+    {
+      "id": "small-compute",
+      "heading": "有限算力与工程配方：四张芯片、权重衰减与大批量稳定"
+    },
+    {
+      "id": "scaling-and-multilingual",
+      "heading": "多语言瓶颈词表与规模化对比：mSigLIP 与 SoViT-400m"
+    },
+    {
+      "id": "negatives-and-noise",
+      "heading": "正负配对失衡与数据噪声鲁棒性"
+    },
+    {
+      "id": "local-code-lab",
+      "heading": "本地源码实验：在合成图文数据集上验证分块等价与偏置作用"
+    },
+    {
+      "id": "source",
+      "heading": "论文之后、原文入口与覆盖声明"
+    }
+  ],
+  "citations": [
+    {
+      "id": "c01",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=1",
+      "labels": [
+        "摘要与 §1，PDF 第1–2页",
+        "§1–§2，PDF 第1–2页",
+        "§1，PDF 第1页",
+        "§1、§4.4–§4.7 与表 1，PDF 第1、6–8页",
+        "表 1，PDF 第1页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c02",
+      "url": "https://arxiv.org/abs/2303.15343v4",
+      "labels": [
+        "论文身份与版本"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c03",
+      "url": "https://arxiv.org/pdf/2303.15343v4",
+      "labels": [
+        "固定原文 PDF"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c04",
+      "url": "https://arxiv.org/abs/2103.00020",
+      "labels": [
+        "CLIP 摘要"
+      ],
+      "role": "background",
+      "sourceVersion": "arXiv 摘要页（论文引用的 CLIP [36]）"
+    },
+    {
+      "id": "c05",
+      "url": "https://arxiv.org/abs/1807.03748",
+      "labels": [
+        "CPC / InfoNCE 摘要"
+      ],
+      "role": "background",
+      "sourceVersion": "arXiv 摘要页（论文引用的 CPC / InfoNCE [46]）"
+    },
+    {
+      "id": "c06",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=3",
+      "labels": [
+        "§3.3，PDF 第3页",
+        "§3.1，PDF 第2–3页",
+        "§3.1，PDF 第3页",
+        "§3.2，PDF 第3页",
+        "§3.2 与致谢，PDF 第3、10页",
+        "§3.2 与 §4.8，PDF 第3、8页",
+        "§3.3 与图 1，PDF 第3页",
+        "§3.3，PDF 第3–4页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c07",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=2",
+      "labels": [
+        "§1–§2，PDF 第1–2页",
+        "§3，PDF 第2页",
+        "算法 1 与 §3.2，PDF 第2–3页",
+        "算法 1，PDF 第2页",
+        "算法 1 与图 1，PDF 第2–3页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c08",
+      "url": "https://arxiv.org/abs/2111.07991",
+      "labels": [
+        "LiT 摘要"
+      ],
+      "role": "background",
+      "sourceVersion": "arXiv 摘要页（论文引用的 LiT [59]）"
+    },
+    {
+      "id": "c09",
+      "url": "https://arxiv.org/abs/2212.00794",
+      "labels": [
+        "FLIP 摘要"
+      ],
+      "role": "background",
+      "sourceVersion": "arXiv 摘要页（论文引用的 FLIP [30]）"
+    },
+    {
+      "id": "c10",
+      "url": "https://arxiv.org/abs/2010.11929",
+      "labels": [
+        "ViT 摘要"
+      ],
+      "role": "background",
+      "sourceVersion": "arXiv 摘要页（论文引用的 ViT [17]）"
+    },
+    {
+      "id": "c11",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=9",
+      "labels": [
+        "§4.9 与表 4，PDF 第9页",
+        "表 4，PDF 第9页",
+        "§4.10 与图 7，PDF 第9页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c12",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=4",
+      "labels": [
+        "§3.3 与 §4.2，PDF 第4–5页",
+        "§4.1–§4.3 与图 2，PDF 第4–6页",
+        "§4.1 与表 8，PDF 第4–5、15页",
+        "图 2–3，PDF 第4–5页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c13",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=14",
+      "labels": [
+        "§4.2 与表 5，PDF 第5、14页",
+        "附录 C 与表 6–7，PDF 第14页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c14",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=5",
+      "labels": [
+        "§4.1 与图 3，PDF 第5、15页",
+        "§4.3 与表 2，PDF 第5–6页",
+        "§4.3 与 §4.6，PDF 第5–8页",
+        "§4.3，PDF 第5页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c15",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=6",
+      "labels": [
+        "表 1 与 §4.4–§4.5，PDF 第1、6–7页",
+        "§4.5 与图 4，PDF 第6–7页",
+        "§4.7 与图 5，PDF 第6–8页",
+        "图 4–5 与表 3，PDF 第6–8页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c16",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=7",
+      "labels": [
+        "§4.5，PDF 第6–7页",
+        "§4.8 与图 6，PDF 第7–9页",
+        "图 6–7 与表 4，PDF 第7–9页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c17",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=8",
+      "labels": [
+        "§4.7，PDF 第7–8页",
+        "§4.6 与表 3，PDF 第7–8页",
+        "表 3，PDF 第8页",
+        "§4.8，PDF 第8–9页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c18",
+      "url": "https://arxiv.org/pdf/2303.15343v4#page=16",
+      "labels": [
+        "§4.3、§4.6 与表 9，PDF 第6–7、16页"
+      ],
+      "role": "primary",
+      "sourceVersion": "v4"
+    },
+    {
+      "id": "c19",
+      "url": "https://arxiv.org/abs/2209.06794",
+      "labels": [
+        "PaLI 摘要"
+      ],
+      "role": "background",
+      "sourceVersion": "arXiv 摘要页（论文引用的 PaLI / WebLI [13]）"
+    },
+    {
+      "id": "c20",
+      "url": "https://arxiv.org/abs/2205.12522",
+      "labels": [
+        "XM3600 摘要"
+      ],
+      "role": "background",
+      "sourceVersion": "arXiv 摘要页（论文引用的 Crossmodal-3600 [44]）"
+    },
+    {
+      "id": "c21",
+      "url": "https://arxiv.org/abs/2305.13035",
+      "labels": [
+        "SoViT 摘要"
+      ],
+      "role": "background",
+      "sourceVersion": "arXiv 摘要页（论文引用的 SoViT-400m [1]）"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/siglip/figure-1-chunked-loss.webp",
+      "sha256": "72bee7f846a26555c43d08f35792d062665a37a48a33122ab684367d9cf9f622",
+      "mime": "image/webp",
+      "alt": "四栏分布式分块损失计算示意图：(a) 初始状态下 Device 1 至 Device 3 各自持有 4 个图像嵌入与 4 个文本嵌入，对应 12×12 全局配对网格的对角块；(b) 每台设备只实体化本地 4×4 亮黄色方块（含对角线正配对 + 与本地负配对 -），算出各自 33% 的损失；(c) 文本嵌入在设备间环状轮换一次，Device 1 拿到 T5:8 并计算新的 4×4 负配对块，损失进度升至 66%；(d) 再次轮换使 Device 1 拿到 T9:12，所有 12×12 配对均被覆盖后做一次跨设备标量求和 Cross Device Σ",
+      "origin": "https://arxiv.org/pdf/2303.15343v4#page=3",
+      "rights": "Zhai 等，arXiv:2303.15343v4（ICCV 2023），图 1。arXiv 默认非独占分发许可，未授予再发布权；仅在私有仓库中作个人学术阅读引用。"
+    },
+    {
+      "path": "assets/siglip/figure-2-batch-scaling.webp",
+      "sha256": "7e4ed1f663dd36e78bb04f836efdcfef418046259c79bafd59139d55792edefb",
+      "mime": "image/webp",
+      "alt": "三联折线图展示预训练批量大小的影响：左图为 SigLiT（训练 18B 样本，横轴批量 2k 至 1024k，纵轴 ImageNet 0-shot 准确率 81% 至 85%），小于 16k 时绿色实线 Sigmoid 显著高于橙色虚线 Softmax，32k 附近双双趋于平缓，Sigmoid 在 256k 达峰值 84.7% 并延伸到 1024k；中图为 SigLIP（训练 9B 样本，横轴 4k 至 307k，纵轴 66% 至 74%），Sigmoid 在 32k 率先见顶达 73.4%，Softmax 到 98k 才见顶 73.2%，307k 时两者均下滑；右图为多语言 mSigLIP（训练 30B 样本，横轴 16k 至 245k，纵轴 XM3600 36 语言平均文搜图 R@1），32k 处最高达 34.9%，继续增大批量一路跌至 32.7%",
+      "origin": "https://arxiv.org/pdf/2303.15343v4#page=4",
+      "rights": "Zhai 等，arXiv:2303.15343v4（ICCV 2023），图 2。arXiv 默认非独占分发许可，未授予再发布权；仅在私有仓库中作个人学术阅读引用。"
+    },
+    {
+      "path": "assets/siglip/figure-4-finetune-wd.webp",
+      "sha256": "3e8db54a68b1fdc6e8588f23508900aa1e85ee39e945e14b002f3707fbc6b95f",
+      "mime": "image/webp",
+      "alt": "上下两幅折线图对比预训练视觉编码器微调策略（横轴为看过的样本数，1 至 24 个一亿样本即 0.1B 至 2.4B）：上图纵轴为 ImageNet 0-shot 准确率，橙线从头训练起步慢但稳步爬升，蓝线常规微调初期冲高到近 58% 后回落停滞并最终仅与从头训练持平，绿线关闭预训练编码器权重衰减后一路平稳升至 71%；下图纵轴为衡量视觉特征质量的 ImageNet 10-shot 线性分类准确率，蓝线常规微调从初期近 70% 大幅滑坡跌到 52% 左右，绿线关闭编码器权重衰减后全程维持在 64%–68% 的高水平",
+      "origin": "https://arxiv.org/pdf/2303.15343v4#page=6",
+      "rights": "Zhai 等，arXiv:2303.15343v4（ICCV 2023），图 4。arXiv 默认非独占分发许可，未授予再发布权；仅在私有仓库中作个人学术阅读引用。"
+    },
+    {
+      "path": "assets/siglip/figure-5-beta2-stability.webp",
+      "sha256": "3ccbccad2de8f39ebb5edd17810511b50d9f75b81e4d76c6414c8e85b84f327f",
+      "mime": "image/webp",
+      "alt": "上中下三联监控曲线对比优化器二阶矩系数 β2=0.999（橙线）与 β2=0.95（绿线）在 1B 至 5B 训练样本间的表现：上图损失 L 中，橙线频繁出现向上尖峰并在接近 4B 样本处彻底发散冲顶，绿线全程平滑下降；中图梯度范数 ||∇w L|| 中，橙线多次爆发超过 10 的剧烈尖峰，绿线偶有单步尖峰（如 2B 处）但迅速回落；下图参数更新幅度 ||Δw|| 中，橙线因慢速动量记忆导致大步长更新并在 4B 处失控，绿线始终稳定在 3 左右",
+      "origin": "https://arxiv.org/pdf/2303.15343v4#page=6",
+      "rights": "Zhai 等，arXiv:2303.15343v4（ICCV 2023），图 5。arXiv 默认非独占分发许可，未授予再发布权；仅在私有仓库中作个人学术阅读引用。"
+    },
+    {
+      "path": "assets/siglip/figure-6-negative-masking.webp",
+      "sha256": "e712b3867cfcd17a66a7632bdd7c5342ba9f873b508ddff1156bf46a19a7c737",
+      "mime": "image/webp",
+      "alt": "三联实验曲线展示不同负样本遮罩策略在正负比从 1:16k 收缩到接近平衡的 1:1.6 时的变化：左图 ImageNet 0-shot 准确率中，绿三角保留最简单负例断崖下跌，蓝圆随机遮罩从约 82.7% 一路降到约 58%，棕星仅保留最难负例基本维持在 79%–82.7%，紫叉保留最难负例并通过延长训练步数对齐总配对数后反而微幅上升超过 83%；中图学到的偏置 b 随负例减少从约 -12.5 单调上升到 -4 至 -3；右图正配对与负配对的平均 logit 随负例减少整体上移，唯独难负例策略下正例平均 logit 保持平稳",
+      "origin": "https://arxiv.org/pdf/2303.15343v4#page=7",
+      "rights": "Zhai 等，arXiv:2303.15343v4（ICCV 2023），图 6。arXiv 默认非独占分发许可，未授予再发布权；仅在私有仓库中作个人学术阅读引用。"
+    }
+  ],
+  "coverage": {
+    "scope": "mainline",
+    "basis": "fulltext",
+    "sections": [
+      "§1–§2: motivation, limits of batch-level softmax normalization, related contrastive/generative/efficient VLP works",
+      "§3.1–§3.3 & Algorithm 1: symmetric softmax baseline, pairwise sigmoid objective with learnable temperature and -10 bias, chunked ring-permute distributed loss",
+      "§4.1–§4.3: SigLiT scaling up to 1M batch size, SigLIP on WebLI English, mSigLIP across 100+ languages with bottlenecked token embeddings",
+      "§4.4–§4.7: 4-chip SigLiT, unlocked vision tower fine-tuning without weight decay, overtrained SigLIP / SoViT-400m models, beta2=0.95 stabilization",
+      "§4.8–§4.10 & Appendices A–E: negative masking study, bias initialization ablation, five-mode corruption robustness, seed variance and hyperparameter sweeps"
+    ],
+    "figuresViewed": [
+      "Figure 1 — main PDF p3 (cropped and reproduced)",
+      "Figure 2 — main PDF p4 (cropped and reproduced)",
+      "Figure 3 — main PDF p5 (inspected on rendered page)",
+      "Figure 4 — main PDF p6 (cropped and reproduced)",
+      "Figure 5 — main PDF p6 (cropped and reproduced)",
+      "Figure 6 — main PDF p7 (cropped and reproduced)",
+      "Figure 7 — main PDF p9 (inspected on rendered page)",
+      "Tables 1–4 — main PDF pp. 1, 5, 8, 9 (checked row by row)",
+      "Tables 5–9 — Appendix PDF pp. 14–16 (checked against main text claims)"
+    ],
+    "limitations": [
+      "覆盖论文主线 §1–§5 与附录 A–E 的关键对照数据，未展开附录表 9 全部 36 个语种的逐语种分析与附录 F 模型卡。",
+      "表 3 中不同公开模型（CLIP、OpenCLIP、EVA-CLIP、SigLIP）使用了不同的训练语料与总样本预算，单变量损失函数对比以图 2、表 5 和表 8 为准。",
+      "文中的 M-4 微批次推演与 research-workspace/source-code/siglip/ 下的 32×32 合成几何图文实验均为导读自建教学材料，用于验证分块等价与偏置梯度性质，未复现原论文 WebLI / LiT 大规模训练。",
+      "原文两处细节差异（§3.2 正文公式相对 Algorithm 1 漏写偏置 b 的负号、表 1 首行 79.8 与正文 79.7% 的四舍五入差异）已在正文与核对记录中如实说明。"
+    ],
+    "reviewBasis": "Revision 1 written directly from fixed arXiv:2303.15343v4 PDF (§1–§5 and Appendices A–F read in full); Figures 1, 2, 4, 5, 6 cropped at 4x zoom and visually verified; Tables 1–8 checked against body prose; local PyTorch ViT+Transformer code executed and verified against §3.2–§3.3."
+  },
+  "purpose": "拆解 SigLIP 怎样用逐对 Sigmoid 损失、先验负偏置与分块环状通信去掉 CLIP 的全局归一化瓶颈，对照原文实验看清批量规模饱和规律，并通过本地双塔源码验证核心机制。"
+}

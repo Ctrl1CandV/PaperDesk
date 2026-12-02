@@ -9,6 +9,9 @@ import { answer } from '../ai/providers/api.mjs';
 import { requestHash, validateBackup } from '../storage/ai-store.mjs';
 import { exportBackupStream, importBackupStream } from '../storage/ai-backup.mjs';
 import { fileURLToPath } from 'node:url';
+import { spawn } from 'node:child_process';
+import { stat } from 'node:fs/promises';
+import { delimiter, resolve } from 'node:path';
 import { createExplorationSyncHandler } from './exploration-sync.mjs';
 
 const HOSTS = new Set(['127.0.0.1:4176', '127.0.0.1:4173', '127.0.0.1:4174']);
@@ -71,6 +74,63 @@ export function createAiServer(dependencies) {
         checkBrowserRequest(request, token);
         if (await workspace(request, response, { readJson, json })) return;
         reject('项目工作区接口不存在。', 404);
+      }
+      if (request.method === 'POST' && (url.pathname === '/api/ai/source-code/open' || url.pathname === '/api/source-code/open')) {
+        checkBrowserRequest(request, token);
+        const input = await readJson(request, 1024);
+        object(input, ['guideId']);
+        if (!isId(input.guideId) || !content.libraryOverview().some(entry => entry.guideId === input.guideId)) reject('论文编号无效。');
+        const sourceRoot = dependencies.sourceCodeDirectory ?? fileURLToPath(new URL('../../research-workspace/source-code/', import.meta.url));
+        const directory = resolve(sourceRoot, input.guideId);
+        try { if (!(await stat(directory)).isDirectory()) reject('这篇论文还没有源码目录。', 404); }
+        catch (error) { if (error instanceof PublicError) throw error; reject('这篇论文还没有源码目录。', 404); }
+        if (dependencies.openInVsCode) await dependencies.openInVsCode(directory);
+        else {
+          const entryCandidates = ['run_experiments.py', 'train_siglip.py', 'train_synthetic.py', 'README.md'];
+          const existingEntries = [];
+          for (const file of entryCandidates) {
+            const candidate = resolve(directory, file);
+            try { if ((await stat(candidate)).isFile()) existingEntries.push(candidate); } catch {}
+          }
+          let codeCmd = null;
+          if (process.platform === 'win32') {
+            for (const dir of (process.env.PATH ?? '').split(delimiter).filter(Boolean)) {
+              const candidate = resolve(dir, 'code.cmd');
+              try { if ((await stat(candidate)).isFile()) { codeCmd = candidate; break; } } catch {}
+            }
+          }
+          const openedViaCli = process.platform === 'win32' && codeCmd
+            ? await new Promise(resolveCli => {
+                const env = {
+                  ...process.env,
+                  PD_VSCODE_CLI: codeCmd,
+                  PD_VSCODE_DIR: directory,
+                  PD_VSCODE_F1: existingEntries[0] ?? '',
+                  PD_VSCODE_F2: existingEntries[1] ?? '',
+                };
+                const psScript = "$a = @('-n', $env:PD_VSCODE_DIR); if ($env:PD_VSCODE_F1) { $a += $env:PD_VSCODE_F1 }; if ($env:PD_VSCODE_F2) { $a += $env:PD_VSCODE_F2 }; Start-Process -FilePath $env:PD_VSCODE_CLI -ArgumentList $a -WindowStyle Normal";
+                const child = spawn('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', psScript], { windowsHide: true, env, stdio: 'ignore' });
+                child.once('error', () => resolveCli(false));
+                child.once('exit', code => resolveCli(code === 0));
+              })
+            : process.platform !== 'win32'
+              ? await new Promise(resolveCli => {
+                  const child = spawn('code', ['-n', directory, ...existingEntries.slice(0, 2)], { detached: true, stdio: 'ignore' });
+                  child.once('error', () => resolveCli(false));
+                  child.once('spawn', () => { child.unref(); resolveCli(true); });
+                })
+              : false;
+          if (!openedViaCli) {
+            const target = `vscode://file/${encodeURI(directory.replace(/\\/g, '/'))}?windowId=_blank`;
+            const launcher = process.platform === 'win32' ? 'explorer.exe' : process.platform === 'darwin' ? 'open' : 'xdg-open';
+            await new Promise((resolveLaunch, rejectLaunch) => {
+              const child = spawn(launcher, [target], { windowsHide: false, stdio: 'ignore' });
+              child.once('error', () => rejectLaunch(new PublicError('未能唤起 VS Code，请检查是否安装并启用了 VS Code 命令行或 vscode:// 链接关联。', 503)));
+              child.once('spawn', resolveLaunch);
+            });
+          }
+        }
+        json(response, 200, { opened: true }); return;
       }
       const store = dependencies.store;
       if (!store) reject('本地 AI 数据库正在启动，请稍后重试。', 503);

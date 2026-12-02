@@ -24,7 +24,8 @@
     "llm-evaluation-survey": 2,
     "agent-evaluation-survey": 2,
     "agentbench": 2,
-    "tau-bench": 2
+    "tau-bench": 2,
+    "siglip": 1
   },
   "entries": [
     {
@@ -585,6 +586,16 @@
         "rank": 18,
         "relation": "editorial-reading-order",
         "reason": "检查最终状态、过程要求与多次运行可靠性的差别。"
+      }
+    },
+    {
+      "guideId": "siglip",
+      "revision": 1,
+      "metadataFile": "guides/siglip.r1.json",
+      "recommendation": {
+        "rank": 25,
+        "relation": "editorial-reading-order",
+        "reason": "从逐对 Sigmoid 损失、先验偏置与分块分布式实现理解视觉语言对比预训练，并结合本地双塔源码验证核心机制。"
       }
     }
   ],

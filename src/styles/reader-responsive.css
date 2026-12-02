@@ -138,6 +138,9 @@
   .diagram-scroll {
     padding-inline:12px
   }
+  .visual-compare-dialog { width:calc(100% - 16px); max-height:calc(100dvh - 16px); padding:12px }
+  .visual-compare-columns { grid-template-columns:minmax(0,1fr); min-height:0; gap:10px }
+  .visual-compare-paper,.visual-compare-guide { max-height:45vh }
   .source-dialog {
     padding:19px 22px 22px
   }

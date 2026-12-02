@@ -20,6 +20,7 @@ const venues: VenueRanking[] = [
     'NIPS 2017 · Advances in Neural Information Processing Systems 30',
   ], ccf: { level: 'A', year: 2026, source: ccf2026 } },
   { kind: 'conference', names: ['ICLR 2023 · International Conference on Learning Representations', 'ICLR 2024', 'ICLR 2025'], ccf: { level: 'A', year: 2026, source: ccf2026 } },
+  { kind: 'conference', names: ['ICCV 2023'], ccf: { level: 'A', year: 2026, source: ccf2026 } },
   { kind: 'journal', names: ['Frontiers of Computer Science', 'Frontiers of Computer Science 20 · Article 2012627'], ccf: { level: 'B', year: 2026, source: ccf2026 } },
   { kind: 'journal', names: ['ACM Computing Surveys 46(4), Article 44'], cas: {
     zone: 1, year: 2025, category: '计算机科学',
@@ -39,6 +40,7 @@ const formalPublications: Record<string, { kind: 'conference' | 'journal'; name:
   'llm-evaluation-survey': { kind: 'journal', name: 'ACM Transactions on Intelligent Systems and Technology', detail: '第 15 卷第 3 期，文章 39', year: 2024, source: 'https://doi.org/10.1145/3641289' },
   agentprune: { kind: 'conference', name: 'ICLR 2025', full: 'International Conference on Learning Representations', year: 2025, source: 'https://proceedings.iclr.cc/paper_files/paper/2025/hash/bbc461518c59a2a8d64e70e2c38c4a0e-Abstract-Conference.html' },
   'tau-bench': { kind: 'conference', name: 'ICLR 2025', full: 'International Conference on Learning Representations', year: 2025, source: 'https://proceedings.iclr.cc/paper_files/paper/2025/file/1b126cc38b8638e07bef37e7b2bb72bf-Paper-Conference.pdf' },
+  siglip: { kind: 'conference', name: 'ICCV 2023', full: 'IEEE/CVF International Conference on Computer Vision', year: 2023, source: 'https://openaccess.thecvf.com/content/ICCV2023/html/Zhai_Sigmoid_Loss_for_Language_Image_Pre-Training_ICCV_2023_paper.html' },
   autogen: { kind: 'conference', name: 'Conference on Language Modeling (COLM)', year: 2024, source: 'https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/' },
 };
 
