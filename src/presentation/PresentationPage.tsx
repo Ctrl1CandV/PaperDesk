@@ -18,6 +18,7 @@ import { PaperFigure } from '../reader/PaperFigure';
 import { VisualPaperContent, type VisualCompareSelection } from '../reader/VisualCompareDialog';
 import { Dialog } from '../ui/Dialog';
 import { TalkOverview, TalkStage, type MapTarget, type Reveal } from './TalkMap';
+import { fetchWorkspaceTalkNotes, mergeTalkNotes, readLocalTalkNotes, saveWorkspaceTalkNote, writeLocalTalkNotes, type TalkNoteMap } from './talkNotes';
 import './presentation.css';
 
 
@@ -28,10 +29,111 @@ function PrintIcon() {
 function Points({ points }: { points: TalkPoint[] }) {
   return <dl className="stop-points">{points.map((point, at) => <div key={at}>{point.key && <dt>{point.key}</dt>}<dd>{point.text}</dd></div>)}</dl>;
 }
-function Sources({ sources, unitId, onGuide }: { sources?: TalkSource[]; unitId?: string; onGuide?: (unitId: string) => void }) {
-  if (!sources?.length && !(unitId && onGuide)) return null;
-  return <footer className="stop-sources">{sources?.map(source => <a key={source.url} href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>)}
-    {unitId && onGuide && <button type="button" className="stop-guide" onClick={() => onGuide(unitId)}>导读原文</button>}</footer>;
+function Sources({ sources, unitId, onGuide, sectionId, sectionLabel, savedNote, onSaveNote }: {
+  sources?: TalkSource[];
+  unitId?: string;
+  onGuide?: (unitId: string) => void;
+  sectionId?: string;
+  sectionLabel?: string;
+  savedNote?: string;
+  onSaveNote?: (sectionId: string, text: string) => Promise<boolean>;
+}) {
+  const hasSources = Boolean(sources?.length || (unitId && onGuide));
+  if (!hasSources && !(sectionId && onSaveNote)) return null;
+  return <>
+    {hasSources && <footer className="stop-sources">{sources?.map(source => <a key={source.url} href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>)}
+      {unitId && onGuide && <button type="button" className="stop-guide" onClick={() => onGuide(unitId)}>导读原文</button>}</footer>}
+    {sectionId && onSaveNote && <StopAnnotation sectionId={sectionId} sectionLabel={sectionLabel ?? sectionId} savedText={savedNote ?? ''} onSave={onSaveNote} />}
+  </>;
+}
+
+function StopAnnotation({ sectionId, sectionLabel, savedText, onSave }: {
+  sectionId: string;
+  sectionLabel: string;
+  savedText: string;
+  onSave: (sectionId: string, text: string) => Promise<boolean>;
+}) {
+  const [draft, setDraft] = useState(savedText);
+  const [saving, setSaving] = useState(false);
+  const [justSaved, setJustSaved] = useState(false);
+  const dirty = draft !== savedText;
+  const dirtyRef = useRef(dirty);
+  dirtyRef.current = dirty;
+  const textareaRef = useRef<HTMLTextAreaElement>(null);
+
+  useEffect(() => {
+    if (!dirtyRef.current) setDraft(savedText);
+  }, [savedText]);
+
+  const resize = useCallback(() => {
+    const el = textareaRef.current;
+    if (!el) return;
+    el.style.height = '0px';
+    el.style.height = `${Math.max(30, el.scrollHeight)}px`;
+  }, []);
+
+  useLayoutEffect(() => { resize(); }, [draft, resize]);
+  useEffect(() => {
+    window.addEventListener('resize', resize, { passive: true });
+    return () => window.removeEventListener('resize', resize);
+  }, [resize]);
+
+  async function commit(nextText = draft) {
+    setSaving(true);
+    setJustSaved(false);
+    try {
+      setDraft(nextText);
+      await onSave(sectionId, nextText);
+      if (nextText.trim()) setJustSaved(true);
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  const hasText = Boolean(draft.trim() || savedText.trim());
+  const hasSaved = Boolean(savedText.trim());
+  const stateClass = `${hasText ? 'has-text' : 'is-empty'}${hasSaved ? ' has-saved' : ''}${dirty ? ' is-dirty' : ''}`;
+
+  return <div className={`stop-annotation ${stateClass}`} data-section-note={sectionId}>
+    <textarea
+      ref={textareaRef}
+      className="stop-annotation-input"
+      rows={1}
+      maxLength={20000}
+      aria-label={`${sectionLabel}补充说明`}
+      placeholder="添加补充说明（保存后可在此直接展示给导师）…"
+      value={draft}
+      onFocus={() => requestAnimationFrame(resize)}
+      onChange={event => { setDraft(event.target.value); setJustSaved(false); }}
+      onKeyDown={event => {
+        if ((event.ctrlKey || event.metaKey) && event.key === 'Enter' && (dirty || draft.trim())) {
+          event.preventDefault();
+          void commit(draft);
+        }
+      }}
+    />
+    <div className="stop-annotation-actions">
+      {(dirty || hasSaved || justSaved) && (
+        <span className="stop-annotation-status" role="status">
+          {saving ? '正在保存…' : dirty ? '未保存（Ctrl+Enter 保存）' : '已保存'}
+        </span>
+      )}
+      {dirty && hasSaved && (
+        <button type="button" className="stop-annotation-btn is-subtle" disabled={saving} onClick={() => { setDraft(savedText); setJustSaved(false); }}>还原</button>
+      )}
+      {hasText && (
+        <button type="button" className="stop-annotation-btn is-subtle" disabled={saving} onClick={() => void commit('')}>清空</button>
+      )}
+      <button
+        type="button"
+        className={`stop-annotation-btn is-save${dirty ? ' is-primary' : ''}`}
+        disabled={saving || !dirty || (!draft.trim() && !hasSaved)}
+        onClick={() => void commit(draft)}
+      >
+        {saving ? '保存中…' : '保存'}
+      </button>
+    </div>
+  </div>;
 }
 function Evidence({ talk, stop }: { talk: Presentation; stop: TalkStop }) {
   const figure = stop.figure ? contentRepository.figure(talk.guideId, talk.revision, stop.figure.asset) : undefined;
@@ -88,6 +190,32 @@ function Talk({ talk, guide }: { talk: Presentation; guide: GuideSummary }) {
   const [active, setActive] = useState(() => Math.max(0, indexOf(window.location.hash.slice(1))));
   const [guideUnit, setGuideUnit] = useState<string>();
   const [sourceCodeMessage, setSourceCodeMessage] = useState('');
+  const [talkNotes, setTalkNotes] = useState<TalkNoteMap>(() => readLocalTalkNotes(talk.guideId, talk.revision));
+  useEffect(() => {
+    const local = readLocalTalkNotes(talk.guideId, talk.revision);
+    setTalkNotes(local);
+    const controller = new AbortController();
+    fetchWorkspaceTalkNotes(talk.guideId, talk.revision, controller.signal).then(remote => {
+      if (controller.signal.aborted || !remote) return;
+      setTalkNotes(current => {
+        const merged = mergeTalkNotes(current, remote);
+        writeLocalTalkNotes(talk.guideId, talk.revision, merged);
+        return merged;
+      });
+    });
+    return () => controller.abort();
+  }, [talk.guideId, talk.revision]);
+  const saveNote = useCallback(async (sectionId: string, text: string) => {
+    const updatedAt = new Date().toISOString();
+    setTalkNotes(current => {
+      const next = { ...current };
+      if (text.trim()) next[sectionId] = { text, updatedAt };
+      else delete next[sectionId];
+      writeLocalTalkNotes(talk.guideId, talk.revision, next);
+      return next;
+    });
+    return saveWorkspaceTalkNote({ guideId: talk.guideId, revision: talk.revision, sectionId, text, updatedAt });
+  }, [talk.guideId, talk.revision]);
   async function openSourceCode() {
     setSourceCodeMessage('');
     try {
@@ -170,7 +298,7 @@ function Talk({ talk, guide }: { talk: Presentation; guide: GuideSummary }) {
           <h2 id="talk-opening" tabIndex={-1}>{talk.title}</h2>
           <p className="talk-paper" lang="en">{guide.metadata.paperTitle}</p>
           <p className="stop-lead">{talk.opening.message}</p>
-          <Sources sources={talk.opening.sources} unitId={talk.opening.unitId} onGuide={setGuideUnit} />
+          <Sources sources={talk.opening.sources} unitId={talk.opening.unitId} onGuide={setGuideUnit} sectionId="opening" sectionLabel="开场" savedNote={talkNotes.opening?.text} onSaveNote={saveNote} />
         </section>
         {talk.parts.map((item, at) => {
           const intro = steps.findIndex(entry => entry.kind === 'part' && entry.part === at);
@@ -187,7 +315,7 @@ function Talk({ talk, guide }: { talk: Presentation; guide: GuideSummary }) {
                 <h3 id={`stop-${stop.id}`} tabIndex={-1}>{stop.title}</h3>
                 <p className="stop-lead">{stop.message}</p>
                 <div className="stop-body"><Evidence talk={talk} stop={stop} />{stop.points && <Points points={stop.points} />}</div>
-                <Sources sources={stop.sources} unitId={stop.unitId} onGuide={setGuideUnit} />
+                <Sources sources={stop.sources} unitId={stop.unitId} onGuide={setGuideUnit} sectionId={stop.id} sectionLabel={stop.title} savedNote={talkNotes[stop.id]?.text} onSaveNote={saveNote} />
               </article>;
             })}
           </section>;
@@ -197,7 +325,7 @@ function Talk({ talk, guide }: { talk: Presentation; guide: GuideSummary }) {
           <h2 id="talk-closing" tabIndex={-1}>{talk.closing.title}</h2>
           <p className="stop-lead">{talk.closing.message}</p>
           <Points points={talk.closing.points} />
-          <Sources sources={talk.closing.sources} unitId={talk.closing.unitId} onGuide={setGuideUnit} />
+          <Sources sources={talk.closing.sources} unitId={talk.closing.unitId} onGuide={setGuideUnit} sectionId="closing" sectionLabel="收束" savedNote={talkNotes.closing?.text} onSaveNote={saveNote} />
         </section>
       </div>
     </div>

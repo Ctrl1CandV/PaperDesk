@@ -13,6 +13,7 @@ import { spawn } from 'node:child_process';
 import { stat } from 'node:fs/promises';
 import { delimiter, resolve } from 'node:path';
 import { createExplorationSyncHandler } from './exploration-sync.mjs';
+import { createTalkNotesHandler } from './talk-notes.mjs';
 
 const HOSTS = new Set(['127.0.0.1:4176', '127.0.0.1:4173', '127.0.0.1:4174']);
 const ORIGINS = new Set(['http://127.0.0.1:4173', 'http://127.0.0.1:4174']);
@@ -54,6 +55,7 @@ export function createAiServer(dependencies) {
   const { config, content, fetchImpl = fetch } = dependencies;
   const token = randomBytes(32).toString('hex'), active = new Map();
   const workspace = createExplorationSyncHandler({ directory: dependencies.workspaceDirectory ?? fileURLToPath(new URL('../../research-workspace/explorations/', import.meta.url)) });
+  const talkNotes = createTalkNotesHandler({ directory: dependencies.talkNotesDirectory ?? fileURLToPath(new URL('../../research-workspace/talk-notes/', import.meta.url)) });
   const activeConversations = new Set();
   let mutatingConnection = false, checkingController = null, importing = false;
   const status = () => ({ ...(dependencies.runtime?.status() ?? {
@@ -73,6 +75,7 @@ export function createAiServer(dependencies) {
         }
         checkBrowserRequest(request, token);
         if (await workspace(request, response, { readJson, json })) return;
+        if (await talkNotes(request, response, { readJson, json })) return;
         reject('项目工作区接口不存在。', 404);
       }
       if (request.method === 'POST' && (url.pathname === '/api/ai/source-code/open' || url.pathname === '/api/source-code/open')) {

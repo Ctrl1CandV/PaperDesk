@@ -89,3 +89,26 @@ test('a guide without a talk outline says so and offers the guide instead', asyn
   await page.goto('/library?article=transformer');
   await expect(page.locator('#present-transformer')).toHaveCount(0);
 });
+
+test('every guide-section row in a talk has a savable annotation box that persists across reloads', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/present/siglip/1');
+  // Opening + 6 stops + closing = 8 annotation boxes, one under each 导读原文 row.
+  await expect(page.locator('.stop-guide')).toHaveCount(8);
+  await expect(page.locator('.stop-annotation')).toHaveCount(8);
+
+  const openingBox = page.locator('#opening .stop-annotation');
+  const input = openingBox.locator('textarea.stop-annotation-input');
+  await input.fill('SYNTHETIC 补充给导师：CLIP 全行概率和为 100%，SigLIP 每个格子独立做二分类。\n第二行：初始偏置 b=-10 让开局默认猜 0.005%，消除首步 52 倍梯度冲击。');
+  await expect(openingBox.getByRole('button', { name: '保存' })).toBeEnabled();
+  await openingBox.getByRole('button', { name: '保存' }).click();
+  await expect(openingBox.locator('.stop-annotation-status')).toHaveText('已保存');
+
+  await page.reload();
+  await expect(page.locator('#opening textarea.stop-annotation-input')).toHaveValue('SYNTHETIC 补充给导师：CLIP 全行概率和为 100%，SigLIP 每个格子独立做二分类。\n第二行：初始偏置 b=-10 让开局默认猜 0.005%，消除首步 52 倍梯度冲击。');
+
+  // Clear restores empty state cleanly.
+  await page.locator('#opening .stop-annotation').getByRole('button', { name: '清空' }).click();
+  await page.reload();
+  await expect(page.locator('#opening textarea.stop-annotation-input')).toHaveValue('');
+});

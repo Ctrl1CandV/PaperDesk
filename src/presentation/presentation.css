@@ -158,6 +158,22 @@
 .stop-sources a:hover { color:var(--accent); }
 .stop-guide { min-height:32px; padding:.2em .7em; border:1px solid var(--line); border-radius:1em; color:var(--accent); font-size:inherit; }
 .stop-guide:hover { border-color:var(--selected-border); background:var(--surface-selected); }
+.stop-annotation { box-sizing:border-box; width:100%; max-width:100%; margin-top:.75em; border-radius:8px; transition:border-color 160ms ease, background-color 160ms ease; }
+.stop-annotation.is-empty:not(:focus-within) { display:flex; align-items:center; gap:8px; padding:4px 6px 4px 12px; border:1px dashed var(--line-strong); background:color-mix(in srgb,var(--surface-soft) 52%,var(--surface)); }
+.stop-annotation.has-text,.stop-annotation:focus-within { display:grid; gap:6px; padding:10px 12px 8px; border:1px solid color-mix(in srgb,var(--part,var(--accent)) 36%,var(--line)); border-left:3.5px solid var(--part,var(--accent)); background:color-mix(in srgb,var(--part,var(--accent)) 5%,var(--surface)); }
+.stop-annotation-input { box-sizing:border-box; width:100%; min-width:0; margin:0; padding:3px 0; border:0; background:transparent; resize:none; overflow:hidden; font:15px/1.6 var(--font-body); color:var(--heading); }
+.stop-annotation-input::placeholder { color:var(--muted); opacity:.8; font-size:13.5px; }
+.stop-annotation-input:focus { outline:none; }
+.stop-annotation-actions { display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:6px 8px; flex:none; }
+.stop-annotation-status { margin-right:auto; font-size:12px; color:var(--muted); }
+.stop-annotation.has-saved:not(.is-dirty) .stop-annotation-status { color:var(--part,var(--accent)); font-weight:600; }
+.stop-annotation-btn { min-height:28px; padding:2px 10px; border:1px solid var(--line); border-radius:6px; background:var(--surface); font-size:12.5px; line-height:1.4; color:var(--ink); white-space:nowrap; }
+.stop-annotation-btn:hover:not(:disabled) { border-color:var(--control-border); color:var(--heading); }
+.stop-annotation-btn.is-subtle { border-color:transparent; background:transparent; color:var(--muted); padding-inline:6px; }
+.stop-annotation-btn.is-subtle:hover:not(:disabled) { color:var(--heading); background:var(--surface-hover); }
+.stop-annotation-btn.is-primary { border-color:var(--accent); background:var(--accent); color:#fff; font-weight:600; }
+.stop-annotation-btn.is-primary:hover:not(:disabled) { opacity:.92; color:#fff; }
+.stop-annotation-btn:disabled { opacity:.55; cursor:default; }
 .talk-guide-dialog { width:min(820px,calc(100% - 28px)); }
 .talk-guide-dialog.is-comparing { width:min(1320px,calc(100% - 28px)); }
 .talk-guide-meta { margin:0 0 12px; font-size:13px; color:var(--muted); }
@@ -195,10 +211,12 @@
   .stop-table tbody th { white-space:normal; }
   .stop-sources a { display:inline-block; padding:11px 0; }
   .stop-guide { min-height:44px; }
+  .stop-annotation.is-empty:not(:focus-within) { padding:6px 8px 6px 10px; }
+  .stop-annotation-btn { min-height:34px; }
 }
 @media print {
   :root:has(.talk-page) { background:#fff; }
-  :root:has(.talk-page) :is(.site-header,.skip-link,.reading-assignment-notice,.exploration-sync,.talk-actions,.talk-back,.talk-story-map,.stop-guide) { display:none !important; }
+  :root:has(.talk-page) :is(.site-header,.skip-link,.reading-assignment-notice,.exploration-sync,.talk-actions,.talk-back,.talk-story-map,.stop-guide,.stop-annotation.is-empty,.stop-annotation-actions) { display:none !important; }
   .talk-page { padding:0; max-width:none; }
   .talk-overview,.talk-story-content { border:0; padding:0; box-shadow:none; }
   .talk-story { display:block; }
