@@ -1,0 +1,49 @@
+# Reinstallable dependencies, builds and local tooling
+/node_modules/
+/dist/
+/.cache/
+
+# Local configuration and private records
+*.local
+*.log
+.env
+.env.*
+!.env.example
+/private/
+/server/config.local.json
+paperdesk-ai-backup-*.json
+/personal-data/
+/backups/
+/research-workspace/
+/content/
+/src/content/catalog-index.json
+/src/content/catalog-index.json.tmp
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.ndjson
+*.jsonl
+*.pdf
+paperdesk-backup-*.json
+paperdesk-*-backup-*.json
+/exploration-*.json
+/research-draft*.md
+/研究文档*.md
+/选文实施文件*.md
+/brief.md
+/receipt-*.json
+
+# Authoring packages and recovery receipts never form part of the app source
+/incoming/
+/.content-update/
+/.source-review/
+
+# Older tooling locations (safe for existing local checkouts)
+/.npm-cache/
+/.playwright/
+/.tmp-tests/
+/test-results/
+/playwright-report/
+/tests/.tmp/
+.DS_Store
+Thumbs.db

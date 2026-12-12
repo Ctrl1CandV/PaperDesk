@@ -1,0 +1,7 @@
+/* Keep this order: later workspace rules refine the original responsive reader. */
+@import './reader-base.css';
+@import './reader-media.css';
+@import './reader-panels.css';
+@import './reader-responsive.css';
+@import './reader-workspace.css';
+@import './reader-navigation.css';
