@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { mkdir, mkdtemp, readdir, readFile, writeFile, rm, symlink, rename } from 'node:fs/promises';
+import { mkdir, mkdtemp, readdir, readFile, writeFile, rm, symlink } from 'node:fs/promises';
 import path from 'node:path';
 import { canonicalJson, limits, normalizedRelativePath, projectRoot, validateContent } from '../../server/content/validation.mjs';
 import { isSafeDiagram, isSafeExternalUrl } from '../../shared/content-policy.mjs';
@@ -32,7 +32,7 @@ async function fixture(t, change = () => {}) {
   t.after(async () => {
     const relative = path.relative(tempParent, rootDir);
     assert.ok(relative && !relative.startsWith('..') && !path.isAbsolute(relative));
-    await rm(rootDir, { recursive: true, force: true });
+    await rm(rootDir, { recursive: true, force: true, maxRetries: 3, retryDelay: 75 });
   });
   const data = syntheticPackage();
   await change(data);
@@ -194,10 +194,12 @@ test('reference-style links and local unit links resolve without bypassing inven
 });
 
 test('rejects linked package directories before following them', async (t) => {
-  const { rootDir } = await fixture(t);
-  const folder = path.join(rootDir, 'content', 'guides');
-  const destination = path.join(rootDir, 'synthetic-target');
-  await rename(folder, destination);
+  // Use a second name for the real directory so Windows need not rename newly written files.
+  const { rootDir } = await fixture(t, data => {
+    data.catalog.entries[0].metadataFile = 'linked-guides/synthetic.json';
+  });
+  const folder = path.join(rootDir, 'content', 'linked-guides');
+  const destination = path.join(rootDir, 'content', 'guides');
   try { await symlink(destination, folder, process.platform === 'win32' ? 'junction' : 'dir'); }
   catch (error) {
     if (['EPERM', 'EACCES', 'ENOTSUP'].includes(error.code)) { t.skip(`Local symlink creation unavailable (${error.code}); rejection not exercised.`); return; }
